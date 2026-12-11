@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MomoStack">
   <meta property="og:title" content="MomoStack — Your Brain's Offline Vault">
-  <meta property="og:description" content="Links, OCR, PDFs and private notes. Captured in one tap, stored 100% on-device, transmitted nowhere.">
+  <meta property="og:description" content="Links, OCR, PDFs and private notes. Captured in one tap, stored on your phone, sent to no one but the sites you save.">
   <meta property="og:url" content="https://bilal140202.github.io/momostack/">
   <meta property="og:image" content="https://bilal140202.github.io/momostack/assets/video/poster.jpg">
 
@@ -38,7 +38,7 @@
     "softwareVersion": "1.0.0",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "author": { "@type": "Person", "name": "Bilal Ansari", "url": "https://ansaribilal.com" },
-    "description": "Offline-first universal link, OCR, and private notes vault for Android. 100% local SQLite, zero telemetry."
+    "description": "Offline-first link, OCR and private notes vault for Android. Local SQLite, no account, no analytics SDK, no ads."
   }
   </script>
 
@@ -88,7 +88,7 @@
         <ul class="nav-links">
           <li><a href="index.html" class="active" aria-current="page">Overview</a></li>
           <li><a href="features/index.html">Features</a></li>
-          <li><a href="privacy/index.html">Zero-Telemetry</a></li>
+          <li><a href="privacy/index.html">Privacy</a></li>
           <li><a href="docs/index.html">Docs</a></li>
           <li><a href="about/index.html">About</a></li>
         </ul>
@@ -115,7 +115,7 @@
     <ul>
       <li><a href="index.html"><i>01</i>Overview</a></li>
       <li><a href="features/index.html"><i>02</i>Features</a></li>
-      <li><a href="privacy/index.html"><i>03</i>Zero-Telemetry</a></li>
+      <li><a href="privacy/index.html"><i>03</i>Privacy</a></li>
       <li><a href="docs/index.html"><i>04</i>Docs</a></li>
       <li><a href="download/index.html"><i>05</i>Download</a></li>
       <li><a href="about/index.html"><i>06</i>About</a></li>
@@ -509,7 +509,7 @@
               </h3>
               <p id="mascotMoodDesc" style="color: var(--text-muted); font-size: 0.94rem; line-height: 1.65; margin-bottom: 24px;">
                 A porcelain dumpling with plush pink-tinted ears and anime sparkle catchlights.
-                Momo guards your links locally — and never sends a single byte to a remote server.
+                Momo keeps your links locally. The only time it talks to the network is to fetch the page you just saved.
               </p>
 
               <div class="mood-pills" role="group" aria-label="Momo moods">
@@ -561,7 +561,7 @@
                 <td>Account &amp; tracking</td>
                 <td class="cell-good">
                   <span class="cell-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
-                  No account required. Zero telemetry.
+                  No account. No analytics SDK. No ads.
                 </td>
                 <td>Mandatory login, behavioral tracking</td>
               </tr>
@@ -665,7 +665,7 @@
             </button>
             <div class="faq-answer">
               <div>
-                The database lives in <code style="font-family: var(--font-mono); color: var(--primary-light);">/data/data/org.momo.linkvault/</code>,
+                The database lives in <code style="font-family: var(--font-mono); color: var(--primary-light);">/data/data/com.momostack.app/</code>,
                 sandboxed by Android kernel UIDs so no other app can touch it without root. On Android 8+ the sandbox plus optional
                 full-disk encryption covers data at rest. MomoStack deliberately requests no storage permission, so there is no
                 shared-storage surface to leak from.
@@ -784,7 +784,7 @@
       </div>
       <span class="footer-clock" id="footerClock">LOCAL — --:--</span>
       <div style="display: flex; gap: 22px;">
-        <a href="privacy/index.html">Zero-Telemetry Policy</a>
+        <a href="privacy/index.html">Privacy Policy</a>
         <a href="https://ansaribilal.com">ansaribilal.com</a>
       </div>
     </div>

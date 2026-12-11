@@ -3,8 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zero-Telemetry Security Manifest — MomoStack</title>
-  <meta name="description" content="Technical audit of MomoStack's zero-cloud architecture. Zero analytics SDKs, local SQLite encryption, stripped URL trackers, and strict Android sandbox isolation.">
+  <title>Privacy Policy — MomoStack</title>
+  <meta name="description" content="What MomoStack stores on your phone, the few requests it makes when you save a link, every permission and its purpose, and how to delete everything.">
+  <link rel="canonical" href="https://bilal140202.github.io/momostack/privacy/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MomoStack">
+  <meta property="og:title" content="Privacy Policy — MomoStack">
+  <meta property="og:description" content="Everything MomoStack keeps on your phone, and the only times anything leaves it.">
+  <meta property="og:url" content="https://bilal140202.github.io/momostack/privacy/">
+  <meta property="og:image" content="https://bilal140202.github.io/momostack/assets/video/poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy — MomoStack">
+  <meta name="twitter:description" content="Everything MomoStack keeps on your phone, and the only times anything leaves it.">
+  <meta name="twitter:image" content="https://bilal140202.github.io/momostack/assets/video/poster.jpg">
   
   <link rel="icon" type="image/svg+xml" href="../assets/branding/momo_master_icon.svg">
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.20/dist/lenis.css">
@@ -32,7 +43,7 @@
         <ul class="nav-links">
           <li><a href="../index.html">Overview</a></li>
           <li><a href="../features/index.html">Features</a></li>
-          <li><a href="index.html" class="active">Zero-Telemetry</a></li>
+          <li><a href="index.html" class="active">Privacy</a></li>
           <li><a href="../docs/index.html">Documentation</a></li>
           <li><a href="../about/index.html">About & Creator</a></li>
         </ul>
@@ -53,138 +64,131 @@
   </header>
 
   <main style="padding: 150px 0 100px;">
-    <div class="container" style="max-width: 900px;">
-      
-      <!-- Page Header -->
-      <div style="text-align: center; margin-bottom: 60px;">
-        <div class="glass-pill accent" style="margin-bottom: 16px;">Verified Architecture Manifest</div>
-        <h1 style="font-size: clamp(2.4rem, 5vw, 3.8rem); font-weight: 800; letter-spacing: -0.02em;" class="text-gradient">
-          Zero Telemetry. Forever.
+    <div class="container" style="max-width: 860px;">
+
+      <div style="margin-bottom: 56px;">
+        <div class="glass-pill accent" style="margin-bottom: 16px;">Privacy policy · Effective 12 December 2026</div>
+        <h1 style="font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -0.02em;" class="text-gradient">
+          What MomoStack does with <em class="serif-accent">your data</em>
         </h1>
-        <p style="color: var(--text-muted); font-size: 1.15rem; line-height: 1.6; margin-top: 16px;">
-          Most note-taking and bookmarking apps build behavioral profiles from your reading habits. MomoStack doesn't even own a server to send your data to.
+        <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; margin-top: 18px;">
+          MomoStack is an Android app. There is no account and no MomoStack server. Everything you
+          save is written to a private database on your phone. This page lists the few moments when
+          something leaves the device, in plain words, because those are the only moments that matter.
+        </p>
+        <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-top: 14px;">
+          Written against the shipped build: package <code>com.momostack.app</code>, versionCode 24,
+          APK SHA-256 <code>a62cb583…d4bbc</code>. If a future build changes what the app sends, this
+          page changes with it.
         </p>
       </div>
 
-      <!-- Core Principle Card -->
-      <div class="glass-panel" style="padding: 36px; margin-bottom: 48px; border-color: rgba(99, 102, 241, 0.4);">
-        <div style="display: flex; gap: 20px; align-items: flex-start;">
-          <div style="padding: 14px; background: rgba(99, 102, 241, 0.15); border-radius: 14px; color: #818CF8; flex-shrink: 0;">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </div>
-          <div>
-            <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 8px;">The Carmack First-Principles Rule of Local Software</h3>
-            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">
-              "If an application does not require a remote server to execute its fundamental promise, maintaining a remote server is an architectural defect, an unnecessary cost center, and an existential privacy risk to the user."
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Section: Telemetry Audit -->
-      <section style="margin-bottom: 60px;">
-        <h2 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 20px; letter-spacing: -0.01em;">1. Telemetry & Tracker Elimination</h2>
-        <div class="glass-panel" style="padding: 32px;">
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px;">
-            MomoStack is compiled with zero analytical dependencies. You can inspect the source code, examine network traffic via Wireshark/Charles Proxy, or decompile the release APK:
+      <section style="margin-bottom: 56px;">
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>01</b> — What stays on your phone</div>
+        <div class="glass-panel" style="padding: 28px;">
+          <p style="color: var(--text-main); line-height: 1.75; margin-bottom: 16px;">
+            Saved links, their titles, descriptions, preview images, read times and tags; the text
+            transcribed from your screenshots; your notes; your categories; your settings. All of it
+            lives in two SQLite databases inside the app's private storage:
           </p>
-          <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
-            <li style="display: flex; align-items: center; gap: 12px; font-size: 0.95rem;">
-              <span style="color: #EF4444; font-weight: 700; font-size: 1.1rem;">✕</span>
-              <span><strong>No Google Firebase Analytics:</strong> Zero user tracking, event logging, or app session profiling.</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 12px; font-size: 0.95rem;">
-              <span style="color: #EF4444; font-weight: 700; font-size: 1.1rem;">✕</span>
-              <span><strong>No Mixpanel / Amplitude / Segment:</strong> Zero telemetry beacons or user journey funnels.</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 12px; font-size: 0.95rem;">
-              <span style="color: #EF4444; font-weight: 700; font-size: 1.1rem;">✕</span>
-              <span><strong>No Third-Party Advertising SDKs:</strong> 100% ad-free forever.</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 12px; font-size: 0.95rem;">
-              <span style="color: #EF4444; font-weight: 700; font-size: 1.1rem;">✕</span>
-              <span><strong>No Remote User Account System:</strong> No passwords, no auth tokens, no database leaks.</span>
-            </li>
+          <div class="code-box" style="margin-bottom: 10px;"><code>/data/data/com.momostack.app/databases/link_vault.db</code></div>
+          <div class="code-box" style="margin-bottom: 16px;"><code>/data/data/com.momostack.app/databases/screenshot_vault.db</code></div>
+          <p style="color: var(--text-muted); line-height: 1.75;">
+            Android gives every app its own Linux user ID, so another app cannot read those files
+            without root access. There is no sync, no cloud backup and no account: we never hold a
+            copy, because there is nowhere for us to hold it.
+          </p>
+        </div>
+      </section>
+
+      <section style="margin-bottom: 56px;">
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>02</b> — What leaves your phone, and only when you act</div>
+        <div class="glass-panel" style="padding: 28px;">
+          <p style="color: var(--text-main); line-height: 1.75; margin-bottom: 18px;">
+            The app has internet access because a saved link is a web page. Four things follow from that:
+          </p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px; color: var(--text-muted); line-height: 1.7;">
+            <li><strong style="color: var(--text-main);">Saving a link.</strong> The app requests that page to read its title, description and preview image.</li>
+            <li><strong style="color: var(--text-main);">Links from platforms whose pages hide that information.</strong> For those, the app asks the platform's own public metadata endpoint, and the URL you saved is sent in the request. That is YouTube, X/Twitter, GitHub, Hugging Face and Instagram. These requests go to those platforms, not to us.</li>
+            <li><strong style="color: var(--text-main);">Archiving a page as an offline PDF.</strong> The app downloads that page and its assets from the site that hosts it.</li>
+            <li><strong style="color: var(--text-main);">Google ML Kit, used for OCR.</strong> The recognition runs entirely on your phone, and Google's own ML Kit terms say the SDK sends metrics about its performance and usage to Google, and that developers must tell users so. Those metrics do not include the images or the text you transcribe, and we never receive them.</li>
           </ul>
-        </div>
-      </section>
-
-      <!-- Section: SQLite Security Sandbox -->
-      <section id="sqlite-sandbox" style="margin-bottom: 60px;">
-        <h2 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 20px; letter-spacing: -0.01em;">2. Local SQLite Sandbox Storage</h2>
-        <div class="glass-panel" style="padding: 32px;">
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px;">
-            Every single saved bookmark, extracted OCR text block, category structure, and private note is persisted in Android's isolated app container:
-          </p>
-          <div class="code-box" style="margin-bottom: 20px;">
-            <code>/data/data/org.momo.linkvault/databases/momo_vault.db</code>
-          </div>
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">
-            This directory is sandboxed via Linux kernel user IDs (UIDs). Other Android apps cannot read, inspect, or modify your database without root privileges.
+          <p style="color: var(--text-muted); line-height: 1.75; margin-top: 18px;">
+            Nothing else is transmitted. No usage events, no identifiers we assign, no session data,
+            no crash reports, no advertising signals.
           </p>
         </div>
       </section>
 
-      <!-- Section: Permissions Audit -->
-      <section style="margin-bottom: 60px;">
-        <h2 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 20px; letter-spacing: -0.01em;">3. Android Permissions Transparency</h2>
-        <div class="glass-panel" style="padding: 32px;">
-          <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
-            <thead>
-              <tr style="border-bottom: 1px solid var(--border-glass); text-align: left;">
-                <th style="padding: 12px 0; color: var(--text-dim);">Permission</th>
-                <th style="padding: 12px 0; color: var(--text-dim);">Strict Scope & Purpose</th>
-              </tr>
-            </thead>
+      <section style="margin-bottom: 56px;">
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>03</b> — What we never ask for</div>
+        <div class="glass-panel" style="padding: 28px;">
+          <p style="color: var(--text-main); line-height: 1.75;">
+            No account, email address or phone number. No analytics SDK of our own. No advertising SDK.
+            No location, camera, microphone, contacts, calendar, SMS or call access: none of those
+            permissions are declared in the app. No reading of your clipboard except when you tap copy.
+          </p>
+        </div>
+      </section>
+
+      <section style="margin-bottom: 56px;">
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>04</b> — Every permission, and its only purpose</div>
+        <div class="compare-table-wrap glass-panel" style="padding: 8px;">
+          <table class="compare-table">
+            <thead><tr><th>Permission</th><th>Why it exists</th></tr></thead>
             <tbody>
-              <tr style="border-bottom: 1px solid var(--border-glass);">
-                <td style="padding: 14px 0; font-family: var(--font-mono); color: #818CF8;">android.permission.INTERNET</td>
-                <td style="padding: 14px 0; color: var(--text-muted);">
-                  Used <strong>only</strong> when you save a URL or initiate offline PDF archival to download the targeted webpage and its OpenGraph metadata. Never sends outbound telemetry.
-                </td>
-              </tr>
-              <tr style="border-bottom: 1px solid var(--border-glass);">
-                <td style="padding: 14px 0; font-family: var(--font-mono); color: #818CF8;">android.permission.READ_MEDIA_IMAGES</td>
-                <td style="padding: 14px 0; color: var(--text-muted);">
-                  Allows the user to select screenshots from their gallery for on-device OCR transcription. MomoStack never accesses photos without explicit user selection.
-                </td>
-              </tr>
-              <tr>
-                <td style="padding: 14px 0; font-family: var(--font-mono); color: #EF4444;">Contacts, Mic, Location, Camera</td>
-                <td style="padding: 14px 0; color: #EF4444; font-weight: 600;">
-                  NEVER requested. Zero access.
-                </td>
-              </tr>
+              <tr><td><code>INTERNET</code></td><td>Fetch the page or the platform metadata for a link you chose to save, and download a page you chose to archive.</td></tr>
+              <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Know whether a connection exists before trying, so saving works offline instead of failing.</td></tr>
+              <tr><td><code>READ_MEDIA_IMAGES</code><br><span style="color: var(--text-muted); font-size: 0.85rem;">(Android 13+)</span></td><td>Read the screenshot you pick for OCR. The app reads only what you select.</td></tr>
+              <tr><td><code>READ_EXTERNAL_STORAGE</code><br><span style="color: var(--text-muted); font-size: 0.85rem;">(Android 12 and below)</span></td><td>The same, on older versions where that is the permission that grants it.</td></tr>
+              <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show the screenshot watcher's notice, which also tells you when it is running.</td></tr>
+              <tr><td><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_DATA_SYNC</code></td><td>Keep the screenshot watcher alive while it waits for new captures.</td></tr>
+              <tr><td><code>WAKE_LOCK</code></td><td>Finish a transcription or an archive download if the screen turns off mid-way.</td></tr>
+              <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restart the watcher after a reboot, if you had it switched on.</td></tr>
             </tbody>
           </table>
         </div>
       </section>
 
-      <!-- Section: URL Stripper -->
-      <section style="margin-bottom: 60px;">
-        <h2 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 20px; letter-spacing: -0.01em;">4. Built-In Surveillance Parameter Stripper</h2>
-        <div class="glass-panel" style="padding: 32px;">
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 16px;">
-            When you share a link from Instagram or Twitter, it usually carries invasive tracking tokens:
+      <section style="margin-bottom: 56px;">
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>05</b> — Exports and backups you make yourself</div>
+        <div class="glass-panel" style="padding: 28px;">
+          <p style="color: var(--text-main); line-height: 1.75;">
+            You can export your whole vault as <code>momostackbackup.json</code> and choose where it
+            goes. Once it is written, that file sits outside the app's private storage, so its safety
+            depends on where you put it. We are not involved in that copy at any point.
           </p>
-          <div class="code-box" style="margin-bottom: 16px;">
-            <code style="color: #EF4444;">https://example.com/article?utm_source=twitter&utm_medium=social&fbclid=IwAR2...</code>
-          </div>
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 16px;">
-            MomoStack's URL Engine strips all known advertising tracking queries before persistence:
-          </p>
-          <div class="code-box">
-            <code style="color: #10B981;">https://example.com/article</code>
-          </div>
         </div>
       </section>
 
-      <!-- Call to Action -->
-      <div style="text-align: center; margin-top: 60px;">
-        <a href="../download/index.html" class="btn-primary" style="padding: 16px 36px; font-size: 1.05rem;">
-          Download MomoStack v1.0.15 Free →
-        </a>
-      </div>
+      <section style="margin-bottom: 56px;">
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>06</b> — Deleting your data</div>
+        <div class="glass-panel" style="padding: 28px;">
+          <p style="color: var(--text-main); line-height: 1.75;">
+            Uninstall the app, or clear its storage in Android settings. That removes everything:
+            links, notes, transcriptions, archives and settings. There is no server-side copy to
+            request deletion of, and nothing to wait for.
+          </p>
+        </div>
+      </section>
+
+      <section style="margin-bottom: 56px;">
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>07</b> — Children, changes, contact</div>
+        <div class="glass-panel" style="padding: 28px;">
+          <p style="color: var(--text-main); line-height: 1.75; margin-bottom: 14px;">
+            MomoStack is a tool for saving and organising your own reading, and it is not directed at
+            children under 13. It has no account, no ads and no purchases.
+          </p>
+          <p style="color: var(--text-main); line-height: 1.75; margin-bottom: 14px;">
+            If a future version changes what the app sends or stores, this page is updated before that
+            version ships, and the effective date above changes with it.
+          </p>
+          <p style="color: var(--text-main); line-height: 1.75;">
+            Questions about any of this: <a href="mailto:ansaribilal0709@gmail.com" style="color: #A5B4FC;">ansaribilal0709@gmail.com</a>.
+            Written and maintained by Bilal Ansari, the app's developer.
+          </p>
+        </div>
+      </section>
 
     </div>
   </main>
@@ -206,7 +210,7 @@
         <ul>
           <li><a href="../features/index.html">Feature Specs</a></li>
           <li><a href="../download/index.html">Download v1.0.15</a></li>
-          <li><a href="index.html">Privacy Guarantee</a></li>
+          <li><a href="index.html">Privacy Policy</a></li>
           <li><a href="../docs/index.html">User Guide</a></li>
         </ul>
       </div>
@@ -236,7 +240,7 @@
         © 2026 MomoStack. Crafted with obsession by <a href="https://ansaribilal.com" target="_blank" rel="noopener noreferrer" style="font-weight: 600; color: #A5B4FC;">Bilal Ansari</a>.
       </div>
       <div style="display: flex; gap: 20px;">
-        <a href="index.html">Zero-Telemetry Policy</a>
+        <a href="index.html">Privacy Policy</a>
         <a href="https://ansaribilal.com">ansaribilal.com</a>
       </div>
     </div>

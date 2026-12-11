@@ -47,7 +47,7 @@ charging rent for data you already own. MomoStack was engineered from first prin
 three failure modes structurally impossible.
 
 The premise is simple: **your saved knowledge should live on your hardware, in an open format,
-behind no account.** MomoStack is a single ~18 MB APK with no network dependency at runtime, no
+behind no account.** MomoStack is a single ~20 MB APK with no backend of its own, no
 analytics SDKs, no advertising identifiers, and no server-side component at all. Uninstall the app
 tomorrow, lose the internet today, or watch the project vanish next year — your vault is a plain
 SQLite file sitting in your app sandbox either way. Because the project is MIT-licensed, the source
@@ -196,7 +196,7 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
 1. **No analytics SDKs.** Zero Firebase, Mixpanel, Amplitude, Sentry, or Google Analytics
    dependencies — verified by dependency audit at every release.
 2. **Local SQLite sandbox.** All data resides in
-   `/data/data/org.momo.linkvault/databases/momo_vault.db`, protected by Android kernel UIDs.
+   `/data/data/com.momostack.app/databases/link_vault.db`, protected by Android kernel UIDs.
    No other app can read it without root.
 3. **Surveillance parameter stripping.** Inbound URLs are sanitized against a deny-list
    (`utm_*`, `fbclid`, `gclid`, share tokens, affiliate hashes) before a single byte is written.
@@ -211,7 +211,7 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
 |----------|-------|
 | Version | `v1.0.15-stable` |
 | Minimum OS | Android 8.0 (Oreo) |
-| Architectures | `arm64-v8a` · `armeabi-v7a` · `x86_64` (universal) |
+| Architectures | `arm64-v8a` only (this build ships one ABI) |
 | Package size | ~19.7 MB |
 | License | MIT |
 

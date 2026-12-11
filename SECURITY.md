@@ -19,7 +19,7 @@ responsibly report a vulnerability.
    crash reporting. The only optional network touchpoint is OpenGraph metadata resolution
    for a freshly captured URL; OCR, notes, search, and PDF reading work with radios off.
 2. **Kernel-enforced data isolation.** The vault database lives at
-   `/data/data/org.momo.linkvault/databases/momo_vault.db`, inside Android's per-app
+   `/data/data/com.momostack.app/databases/link_vault.db`, inside Android's per-app
    sandbox. Other applications cannot read it without root access.
 3. **Minimal permission footprint.** MomoStack deliberately requests no storage
    permission. There is no shared-storage surface to leak from, and no media-scanning
