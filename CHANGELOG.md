@@ -31,6 +31,58 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.2] — 2026-12-13
+
+### Fixed
+
+- **The share sheet listed MomoStack three times.** The manifest carried the App Link filter, the
+  `momostack://save` fallback and a `SEND` filter three times over (`text/plain`, `text/*`, `*/*`),
+  and Android returns one chooser row per matching filter. Each filter now appears once, and the
+  catch-all `*/*` that offered MomoStack for files it cannot handle is gone; `image/*` stays so a
+  shared screenshot still reaches the Screenshot Vault.
+- **Android 15 killed the screenshot watcher, and then the app at launch.** A `dataSync` foreground
+  service is capped at six hours in any 24-hour window for apps targeting API 35 or higher. The
+  watcher had no `onTimeout` override, so the system killed the process with a
+  `RemoteServiceException`; starting it again while the budget was spent threw
+  `ForegroundServiceStartNotAllowedException` inside `Application.onCreate`. The service now stops
+  itself in `onTimeout` and posts a notice that says why capture paused, `start()` reports whether
+  the service really started, and the Screenshot Vault toggle tells the user when Android refused
+  instead of showing capture as on when it is not.
+
+## [1.1.1] — 2026-12-12
+
+### Added
+
+- **Android Auto Backup.** The two databases and the screenshot folder are covered by
+  `backup_rules.xml` and `data_extraction_rules.xml`, so a reinstall restores the vault from the
+  user's own Google account. Manual export is unchanged and remains the only route on a phone with
+  no Google account.
+- **An https save link.** `https://bilal140202.github.io/momostack/save/?url=...` opens the app and
+  saves the link with no share sheet, verified with `assetlinks.json` and a `momostack://save`
+  fallback.
+
+### Fixed
+
+- The Screenshot Vault read "1 saved items" for a single item. Four screens also carried hardcoded
+  version strings three releases old; all of them now read `BuildConfig`.
+
+## [1.1.0] — 2026-12-12
+
+### Changed
+
+- **Targets Android 16 (API 36)**, the level Play requires for a new app since 31 August 2026.
+  AGP 8.13.2, Gradle 8.13, compileSdk 36.
+- **Rotated the release key.** The key used up to 1.0.16 had been committed to the public
+  repository, so every build from 1.1.0 on is signed with a new certificate and cannot update over
+  an older install.
+- The privacy document and README now name the metadata endpoints the app contacts, and disclose
+  Google ML Kit's own usage metrics, instead of claiming nothing leaves the device.
+
+### Fixed
+
+- The bottom navigation wrapped "Categories" onto a second line at narrow widths.
+- The Gradle wrapper jar was missing, so a fresh clone could not run `./gradlew`.
+
 ## [1.0.15] — 2026-11-02
 
 ### Added

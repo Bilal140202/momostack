@@ -6,15 +6,15 @@
 
 <p align="center">
   <strong>The offline-first universal link, OCR, and private notes vault for Android.</strong><br>
-  Captured in one tap. Persisted to local SQLite. Transmitted <em>nowhere</em> — ever.
+  Captured in one tap. Persisted to local SQLite. Nothing is sent to a MomoStack server.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Bilal140202/momostack/releases/tag/v1.0.15"><img src="https://img.shields.io/badge/Release-v1.0.15--stable-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.0.15"></a>
+  <a href="https://github.com/Bilal140202/momostack/releases/tag/v1.1.2"><img src="https://img.shields.io/badge/Release-v1.1.2-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.1.2"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License MIT"></a>
   <a href="https://bilal140202.github.io/momostack/"><img src="https://img.shields.io/badge/Site-GitHub%20Pages-06B6D4?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages"></a>
   <a href="https://ansaribilal.com"><img src="https://img.shields.io/badge/Crafted%20by-Bilal%20Ansari-F43F5E?style=flat-square" alt="Bilal Ansari"></a>
-  <img src="https://img.shields.io/badge/Telemetry-Zero-10B981?style=flat-square" alt="Zero telemetry">
+  <img src="https://img.shields.io/badge/Telemetry-No%20analytics%20of%20our%20own-10B981?style=flat-square" alt="No analytics SDK of our own">
 </p>
 
 ---
@@ -27,8 +27,8 @@
 - [The Landing Site](#the-landing-site)
 - [Design System — Obsidian Editorial](#design-system--obsidian-editorial)
 - [Motion & Interaction Inventory](#motion--interaction-inventory)
-- [Zero-Telemetry Architecture](#zero-telemetry-architecture)
-- [Download & Verification (v1.0.15)](#download--verification-v10)
+- [What leaves the phone](#what-leaves-the-phone)
+- [Download & Verification (v1.1.2)](#download--verification-v112)
 - [Running the Site Locally](#running-the-site-locally)
 - [Deployment](#deployment)
 - [Repository Structure](#repository-structure)
@@ -191,51 +191,65 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
 | Footer clock | Interval | Live local `HH:MM` in the footer meta bar |
 | Toast notifications | Actions | Slide-in status pill, 2.6 s auto-dismiss |
 
-## Zero-Telemetry Architecture
+## What leaves the phone
 
-1. **No analytics SDKs.** Zero Firebase, Mixpanel, Amplitude, Sentry, or Google Analytics
-   dependencies — verified by dependency audit at every release.
+1. **No analytics of our own.** No Firebase Analytics, Crashlytics, Mixpanel, Amplitude, Sentry,
+   Facebook SDK, AppsFlyer or Google Analytics in the build, and no advertising ID permission.
+   Checked against the signed artifact, not the dependency list alone.
 2. **Local SQLite sandbox.** All data resides in
    `/data/data/com.momostack.app/databases/link_vault.db`, protected by Android kernel UIDs.
    No other app can read it without root.
 3. **Surveillance parameter stripping.** Inbound URLs are sanitized against a deny-list
-   (`utm_*`, `fbclid`, `gclid`, share tokens, affiliate hashes) before a single byte is written.
-4. **On-device OCR.** ML Kit neural models execute 100% on device silicon with zero network
-   transmission — airplane mode is the intended operating environment, not a degraded one.
-5. **No requested dangerous permissions.** MomoStack requests no storage permission, so there
-   is no shared-storage surface to leak from.
+   (`utm_*`, `fbclid`, `gclid`, share tokens, affiliate hashes) before the link is written.
+4. **On-device OCR, with Google's metrics disclosed.** ML Kit recognition runs on the phone.
+   The SDK still reports its own performance and usage metrics to Google, which Google's terms
+   require apps to disclose, and the [privacy page](https://bilal140202.github.io/momostack/privacy/)
+   says so in plain words.
+5. **Four moments data leaves the device**, all of them a consequence of saving a link: the page
+   you saved, the platform metadata endpoint for YouTube, X, GitHub, Hugging Face and Instagram,
+   the page you chose to archive as a PDF, and ML Kit's metrics.
+6. **Android's own backup is a copy you control.** The app opts in to Auto Backup, so the two
+   databases and the screenshot folder can be copied to your own Google account by the system.
+   MomoStack cannot read that copy. Section 02 of the privacy page covers it, and how to switch
+   it off.
 
-## Download & Verification (v1.0.15)
+## Download & Verification (v1.1.2)
 
 | Property | Value |
 |----------|-------|
-| Version | `v1.0.15-stable` |
+| Version | `v1.1.2` (versionCode 28) |
 | Minimum OS | Android 8.0 (Oreo) |
-| Architectures | `arm64-v8a` only (this build ships one ABI) |
-| Package size | ~19.7 MB |
+| Target | Android 16 (API 36) |
+| Architectures | Universal APK: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Play delivers per-device splits from the AAB. |
+| Package size | __APK_SIZE__ |
+| Signing certificate SHA-256 | `f626934a9843828b4106167174672844529a5ee3c7472982ca6038bb6a13103f` |
 | License | MIT |
 
 **SHA-256 checksum:**
 
 ```text
-a62cb5831dffa9f8e33c52a311dbe2bdf807fdc0d7c0a7ae235533e2d89d4bbc
+__APK_SHA256__
 ```
 
 **Verify on Linux / macOS:**
 
 ```bash
-sha256sum momostack-v1.0.15.apk        # Linux
-shasum -a 256 momostack-v1.0.15.apk    # macOS
+sha256sum momostack-v1.1.2.apk        # Linux
+shasum -a 256 momostack-v1.1.2.apk    # macOS
 ```
 
 **Verify on Windows (PowerShell):**
 
 ```powershell
-Get-FileHash .\momostack-v1.0.15.apk -Algorithm SHA256
+Get-FileHash .\momostack-v1.1.2.apk -Algorithm SHA256
 ```
 
 Then grab the APK from the [Download Hub](https://bilal140202.github.io/momostack/download/)
-or the [GitHub Releases](https://github.com/Bilal140202/momostack/releases/tag/v1.0.15) page.
+or the [GitHub Releases](https://github.com/Bilal140202/momostack/releases/tag/v1.1.2) page.
+
+The 1.0.15 build was signed with a key that had been committed to a public repository. Every build
+from 1.1.0 on is signed with the rotated key above, so Android refuses to install one over the
+other: uninstall first, and export your vault before you do.
 
 ## Running the Site Locally
 
@@ -297,8 +311,13 @@ momostack/
 
 See [CHANGELOG.md](CHANGELOG.md) for the full history. Current release:
 
+- **v1.1.2** — Share sheet lists MomoStack once instead of three times, and the screenshot watcher
+  stops cleanly when Android 15's six-hour background limit is reached instead of being killed.
+- **v1.1.1** — Android Auto Backup for the vault, and an https save link that opens the app.
+- **v1.1.0** — Targets Android 16 (API 36), signed with the rotated release key, real version
+  numbers on screen, bottom navigation fixed at narrow widths, honest privacy page.
 - **v1.0.15** — Production debut: six-pillar feature set, Obsidian Editorial site redesign with
-  full motion engine, zero-telemetry audit pages, and SHA-256 verifiable distribution.
+  full motion engine, and SHA-256 verifiable distribution.
 
 ## Contributing
 

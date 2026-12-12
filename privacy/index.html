@@ -54,7 +54,7 @@
           ansaribilal.com
         </a>
         <a href="../download/index.html" class="btn-primary" style="padding: 10px 20px; font-size: 0.85rem;">
-          Download v1.1.1
+          Download v1.1.2
         </a>
         <button class="mobile-toggle" aria-label="Toggle navigation menu">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -67,7 +67,7 @@
     <div class="container" style="max-width: 860px;">
 
       <div style="margin-bottom: 56px;">
-        <div class="glass-pill accent" style="margin-bottom: 16px;">Privacy policy · Effective 12 December 2026</div>
+        <div class="glass-pill accent" style="margin-bottom: 16px;">Privacy policy · Effective 13 December 2026</div>
         <h1 style="font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -0.02em;" class="text-gradient">
           What MomoStack does with <em class="serif-accent">your data</em>
         </h1>
@@ -77,9 +77,9 @@
           something leaves the device, in plain words, because those are the only moments that matter.
         </p>
         <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-top: 14px;">
-          Written against the shipped build: package <code>com.momostack.app</code>, versionCode 24,
-          APK SHA-256 <code>a62cb583…d4bbc</code>. If a future build changes what the app sends, this
-          page changes with it.
+          Written against the shipped build: package <code>com.momostack.app</code>, versionCode 28,
+          APK SHA-256 <code>__APK_SHA256__</code>. If a future build changes what the app sends or
+          stores, this page changes with it.
         </p>
       </div>
 
@@ -95,14 +95,38 @@
           <div class="code-box" style="margin-bottom: 16px;"><code>/data/data/com.momostack.app/databases/screenshot_vault.db</code></div>
           <p style="color: var(--text-muted); line-height: 1.75;">
             Android gives every app its own Linux user ID, so another app cannot read those files
-            without root access. There is no sync, no cloud backup and no account: we never hold a
-            copy, because there is nowhere for us to hold it.
+            without root access. There is no sync, no account and no MomoStack server: we never hold
+            a copy, because there is nowhere for us to hold it. One copy can exist that we do not
+            control, and section 02 describes it: the backup Android itself keeps in your own Google
+            account.
           </p>
         </div>
       </section>
 
       <section style="margin-bottom: 56px;">
-        <div class="eyebrow" style="margin-bottom: 18px;"><b>02</b> — What leaves your phone, and only when you act</div>
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>02</b> — Android's own backup, and how to switch it off</div>
+        <div class="glass-panel" style="padding: 28px;">
+          <p style="color: var(--text-main); line-height: 1.75; margin-bottom: 16px;">
+            Your phone can copy the app's data to your own Google account through Android's backup
+            service. It only runs if device backup is on, MomoStack does not trigger it and cannot
+            read it, and the copy belongs to your Google account rather than to us. We have no key to
+            it and no way to see it.
+          </p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px; color: var(--text-muted); line-height: 1.7; margin-bottom: 16px;">
+            <li><strong style="color: var(--text-main);">What is copied.</strong> The two databases above (links, notes, categories, and the text pulled out of your screenshots) and the screenshot folder.</li>
+            <li><strong style="color: var(--text-main);">What is not.</strong> The offline PDF pages, the cache, and anything you exported by hand.</li>
+            <li><strong style="color: var(--text-main);">When.</strong> Android schedules it about once a day, when the phone is idle, charging and on Wi-Fi. It is not instant, and it does not run while you are using the app. A restore happens when you install the app again, signed into the same Google account.</li>
+            <li><strong style="color: var(--text-main);">Switching it off.</strong> Settings → System → Backup on most phones, or search Settings for "Backup". That stops it for every app on the phone, not only this one. Google's backup settings also list what is stored for each app and let you delete it.</li>
+          </ul>
+          <p style="color: var(--text-muted); line-height: 1.75;">
+            If you would rather not involve Google at all, the export in section 06 writes the whole
+            vault to a file you choose, and it works on a phone with no Google account.
+          </p>
+        </div>
+      </section>
+
+      <section style="margin-bottom: 56px;">
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>03</b> — What leaves your phone, and only when you act</div>
         <div class="glass-panel" style="padding: 28px;">
           <p style="color: var(--text-main); line-height: 1.75; margin-bottom: 18px;">
             The app has internet access because a saved link is a web page. Four things follow from that:
@@ -121,37 +145,43 @@
       </section>
 
       <section style="margin-bottom: 56px;">
-        <div class="eyebrow" style="margin-bottom: 18px;"><b>03</b> — What we never ask for</div>
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>04</b> — What we never ask for</div>
         <div class="glass-panel" style="padding: 28px;">
           <p style="color: var(--text-main); line-height: 1.75;">
             No account, email address or phone number. No analytics SDK of our own. No advertising SDK.
             No location, camera, microphone, contacts, calendar, SMS or call access: none of those
-            permissions are declared in the app. No reading of your clipboard except when you tap copy.
+            permissions are declared in the app. No access to your photo library either, which is why
+            a screenshot reaches MomoStack by sharing it to the app or by picking it with Android's
+            own photo picker, both of which hand over only the one image you chose. No reading of your
+            clipboard except when you tap copy.
           </p>
         </div>
       </section>
 
       <section style="margin-bottom: 56px;">
-        <div class="eyebrow" style="margin-bottom: 18px;"><b>04</b> — Every permission, and its only purpose</div>
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>05</b> — Every permission, and its only purpose</div>
         <div class="compare-table-wrap glass-panel" style="padding: 8px;">
           <table class="compare-table">
             <thead><tr><th>Permission</th><th>Why it exists</th></tr></thead>
             <tbody>
               <tr><td><code>INTERNET</code></td><td>Fetch the page or the platform metadata for a link you chose to save, and download a page you chose to archive.</td></tr>
               <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Know whether a connection exists before trying, so saving works offline instead of failing.</td></tr>
-              <tr><td><code>READ_MEDIA_IMAGES</code><br><span style="color: var(--text-muted); font-size: 0.85rem;">(Android 13+)</span></td><td>Read the screenshot you pick for OCR. The app reads only what you select.</td></tr>
-              <tr><td><code>READ_EXTERNAL_STORAGE</code><br><span style="color: var(--text-muted); font-size: 0.85rem;">(Android 12 and below)</span></td><td>The same, on older versions where that is the permission that grants it.</td></tr>
               <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show the screenshot watcher's notice, which also tells you when it is running.</td></tr>
-              <tr><td><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_DATA_SYNC</code></td><td>Keep the screenshot watcher alive while it waits for new captures.</td></tr>
               <tr><td><code>WAKE_LOCK</code></td><td>Finish a transcription or an archive download if the screen turns off mid-way.</td></tr>
               <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restart the watcher after a reboot, if you had it switched on.</td></tr>
             </tbody>
           </table>
         </div>
+        <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.7; margin-top: 14px;">
+          The app also declares one permission for itself,
+          <code>com.momostack.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>, which AndroidX adds
+          so that only MomoStack can send broadcasts to its own internal receivers. Nothing outside
+          the app can hold it.
+        </p>
       </section>
 
       <section style="margin-bottom: 56px;">
-        <div class="eyebrow" style="margin-bottom: 18px;"><b>05</b> — Exports and backups you make yourself</div>
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>06</b> — Exports and backups you make yourself</div>
         <div class="glass-panel" style="padding: 28px;">
           <p style="color: var(--text-main); line-height: 1.75;">
             You can export your whole vault as <code>momostackbackup.json</code> and choose where it
@@ -162,18 +192,21 @@
       </section>
 
       <section style="margin-bottom: 56px;">
-        <div class="eyebrow" style="margin-bottom: 18px;"><b>06</b> — Deleting your data</div>
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>07</b> — Deleting your data</div>
         <div class="glass-panel" style="padding: 28px;">
           <p style="color: var(--text-main); line-height: 1.75;">
-            Uninstall the app, or clear its storage in Android settings. That removes everything:
-            links, notes, transcriptions, archives and settings. There is no server-side copy to
-            request deletion of, and nothing to wait for.
+            Uninstall the app, or clear its storage in Android settings. That removes everything on
+            the phone: links, notes, transcriptions, archives and settings. If Android had already
+            backed the app up, a copy can still sit in your Google account until you delete it there
+            or it expires; we cannot see or delete that copy, because it is not ours. There is no
+            MomoStack server holding anything, so there is nothing to request from us and nothing to
+            wait for.
           </p>
         </div>
       </section>
 
       <section style="margin-bottom: 56px;">
-        <div class="eyebrow" style="margin-bottom: 18px;"><b>07</b> — Children, changes, contact</div>
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>08</b> — Children, changes, contact</div>
         <div class="glass-panel" style="padding: 28px;">
           <p style="color: var(--text-main); line-height: 1.75; margin-bottom: 14px;">
             MomoStack is a tool for saving and organising your own reading, and it is not directed at
@@ -209,7 +242,7 @@
         <h4>Product</h4>
         <ul>
           <li><a href="../features/index.html">Feature Specs</a></li>
-          <li><a href="../download/index.html">Download v1.1.1</a></li>
+          <li><a href="../download/index.html">Download v1.1.2</a></li>
           <li><a href="index.html">Privacy Policy</a></li>
           <li><a href="../docs/index.html">User Guide</a></li>
         </ul>
