@@ -221,14 +221,14 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
 | Minimum OS | Android 8.0 (Oreo) |
 | Target | Android 16 (API 36) |
 | Architectures | Universal APK: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Play delivers per-device splits from the AAB. |
-| Package size | __APK_SIZE__ |
+| Package size | 50446788 bytes |
 | Signing certificate SHA-256 | `f626934a9843828b4106167174672844529a5ee3c7472982ca6038bb6a13103f` |
 | License | MIT |
 
 **SHA-256 checksum:**
 
 ```text
-__APK_SHA256__
+b1cd3660f38d6f7dbef66504f43811795ae9cb32e20086b5299164504627d31a
 ```
 
 **Verify on Linux / macOS:**

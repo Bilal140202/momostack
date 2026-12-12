@@ -78,7 +78,7 @@
         </p>
         <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-top: 14px;">
           Written against the shipped build: package <code>com.momostack.app</code>, versionCode 28,
-          APK SHA-256 <code>__APK_SHA256__</code>. If a future build changes what the app sends or
+          APK SHA-256 <code>b1cd3660f38d6f7dbef66504f43811795ae9cb32e20086b5299164504627d31a</code>. If a future build changes what the app sends or
           stores, this page changes with it.
         </p>
       </div>
@@ -167,6 +167,7 @@
               <tr><td><code>INTERNET</code></td><td>Fetch the page or the platform metadata for a link you chose to save, and download a page you chose to archive.</td></tr>
               <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Know whether a connection exists before trying, so saving works offline instead of failing.</td></tr>
               <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show the screenshot watcher's notice, which also tells you when it is running.</td></tr>
+              <tr><td><code>FOREGROUND_SERVICE</code></td><td>Used by the app's background work queue when Android requires a queued job, such as resolving a saved link, to finish in the foreground. It is not a screenshot watcher: that service is gone.</td></tr>
               <tr><td><code>WAKE_LOCK</code></td><td>Finish a transcription or an archive download if the screen turns off mid-way.</td></tr>
               <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restart the watcher after a reboot, if you had it switched on.</td></tr>
             </tbody>
