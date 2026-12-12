@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Save to MomoStack</title>
+  <meta name="description" content="Save any link straight into MomoStack from a button on any website.">
+  <link rel="canonical" href="https://bilal140202.github.io/momostack/save/">
+  <link rel="icon" type="image/svg+xml" href="../assets/branding/momo_master_icon.svg">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+  <div class="ambient-bg">
+    <div class="ambient-grid"></div>
+    <div class="ambient-noise"></div>
+    <div class="ambient-blob-1"></div>
+    <div class="ambient-blob-2"></div>
+  </div>
+
+  <main style="padding: 120px 0 80px;">
+    <div class="container" style="max-width: 620px; text-align: center;">
+      <img src="../assets/branding/momo_master_icon.svg" alt="MomoStack" width="76" height="76" style="width:76px;height:76px;border-radius:20px;margin-bottom:24px;">
+      <h1 class="display-lg" style="font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 16px;">
+        Saving to <em class="serif-accent">MomoStack</em>
+      </h1>
+
+      <p id="status" style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 28px;">
+        Opening the app&hellip;
+      </p>
+
+      <div id="fallback" style="display:none;">
+        <div class="glass-panel" style="padding: 26px; text-align: left; margin-bottom: 24px;">
+          <p style="color: var(--text-main); line-height: 1.7; margin-bottom: 14px;">
+            MomoStack did not open. That usually means it is not installed on this phone, or this
+            browser is not allowed to hand the link over.
+          </p>
+          <p style="color: var(--text-muted); line-height: 1.7;">
+            Install it, then come back to this link and it will go straight into the app.
+            If it is already installed, tap the button below.
+          </p>
+        </div>
+        <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+          <a id="openApp" class="btn-primary" style="padding: 16px 28px;" href="#">Open in MomoStack</a>
+          <a class="btn-secondary" style="padding: 16px 28px;" href="../download/index.html">Download the APK</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var target = params.get('url') || '';
+      var appLink = 'momostack://save?url=' + encodeURIComponent(target);
+      document.getElementById('openApp').setAttribute('href', appLink);
+
+      var status = document.getElementById('status');
+      var fallback = document.getElementById('fallback');
+
+      if (!target) {
+        status.textContent = 'This page needs a link to save. It is meant to be used as a save button: /save/?url=THE-LINK.';
+        fallback.style.display = 'block';
+        return;
+      }
+
+      if (/Android/i.test(navigator.userAgent)) {
+        // The verified app link usually takes over before this runs. If we are still here,
+        // try the app's own scheme, then show the install instructions.
+        location.href = appLink;
+        setTimeout(function () {
+          status.textContent = 'MomoStack did not answer.';
+          fallback.style.display = 'block';
+        }, 1200);
+      } else {
+        status.textContent = 'This save link works on an Android phone with MomoStack installed.';
+        fallback.style.display = 'block';
+      }
+    })();
+  </script>
+</body>
+</html>
