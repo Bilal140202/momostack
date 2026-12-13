@@ -31,6 +31,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.3] — 2026-12-13
+
+### Changed
+
+- **64-bit ARM APK.** `momostack-v1.1.3-arm64-v8a.apk` ships the `arm64-v8a` libraries only, which
+  takes the download from 50,446,784 bytes to 20,459,270 bytes. No code changed; the difference is
+  which ABIs are packaged. The universal APK is still published as `momostack-release.apk`
+  (50,446,784 bytes) for 32-bit and x86 devices, and both are signed with the same certificate.
+
+### Fixed
+
+- **Stale source links.** Every link to the app's source, across the site and the README, pointed at
+  `Bilal140202/momostack-android`, a copy frozen at versionCode 28. They now point at
+  `hamza140202/link-vault`, where the app is developed and where the releases are published from.
+
+---
+
 ## [1.1.2] — 2026-12-13
 
 ### Fixed
