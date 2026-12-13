@@ -35,49 +35,14 @@
       document.querySelectorAll('.split-line').forEach((el) => el.classList.add('revealed'));
       initParallax(true);
     } else {
-      runPreloader(() => {
-        initSplitText();
-        initReveals();
-        initParallax(false);
-      });
+      // No preloader: the page paints with its content already in place, so a link preview,
+      // a screenshot or a slow phone never catches a black curtain.
+      initSplitText();
+      initReveals();
+      initParallax(false);
     }
   });
 
-  /* ============================================================
-     PRELOADER — counter + curtain lift
-     ============================================================ */
-  function runPreloader(onDone) {
-    const preloader = document.getElementById('preloader');
-    if (!preloader) { onDone(); return; }
-
-    // Lock scroll during load
-    document.documentElement.classList.add('lenis-stopped');
-
-    const pctEl = document.getElementById('preloaderPct');
-    const barEl = document.getElementById('preloaderBar');
-    const DURATION = 1250;
-    const start = performance.now();
-
-    const tick = (now) => {
-      const t = Math.min((now - start) / DURATION, 1);
-      const eased = 1 - Math.pow(1 - t, 3);
-      const pct = Math.round(eased * 100);
-      if (pctEl) pctEl.textContent = pct + '%';
-      if (barEl) barEl.style.width = pct + '%';
-
-      if (t < 1) {
-        requestAnimationFrame(tick);
-      } else {
-        setTimeout(() => {
-          preloader.classList.add('complete');
-          document.documentElement.classList.remove('lenis-stopped');
-          setTimeout(() => { preloader.style.display = 'none'; }, 1100);
-          onDone();
-        }, 180);
-      }
-    };
-    requestAnimationFrame(tick);
-  }
 
   /* ============================================================
      SPLIT TEXT — word-level stagger for hero headline

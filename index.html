@@ -47,18 +47,9 @@
   <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
 
   <link rel="stylesheet" href="assets/css/main.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-
-  <!-- ============ PRELOADER ============ -->
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader-mark">
-      <img src="assets/branding/momo_master_icon.svg" alt="">
-      <span>MomoStack</span>
-    </div>
-    <div class="preloader-bar"><i id="preloaderBar"></i></div>
-    <div class="preloader-count">PREPARING VAULT — <b id="preloaderPct">0%</b></div>
-  </div>
 
   <!-- ============ CUSTOM CURSOR ============ -->
   <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
@@ -128,7 +119,7 @@
     <section class="hero-section">
       <div class="container">
 
-        <div class="hero-eyebrow-row" data-reveal="fade">
+        <div class="hero-eyebrow-row">
           <div class="glass-pill accent live-pulse"><span>v1.1.2 Production Release</span></div>
           <div class="glass-pill"><span>Android 8.0+ · Offline by Design</span></div>
         </div>
@@ -138,13 +129,13 @@
           <span class="split-line text-shimmer" data-split data-split-delay="0.14">Captured at zero latency.</span>
         </h1>
 
-        <p class="lead" style="max-width: 680px; margin: 0 auto 40px;" data-reveal data-reveal-delay="0.35">
+        <p class="lead" style="max-width: 680px; margin: 0 auto 40px;">
           Never lose another article, video, receipt, or code snippet. Share-sheet capture in one tap,
           on-device OCR, offline PDF archival, and private notes — persisted to a local SQLite vault
           that no server, subscription, or shutdown can ever take from you.
         </p>
 
-        <div style="display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap;" data-reveal data-reveal-delay="0.45">
+        <div style="display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap;">
           <a href="download/index.html" class="btn-primary" data-magnetic style="font-size: 1rem; padding: 18px 36px;">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
             Download the APK — Free
@@ -156,7 +147,7 @@
         </div>
 
         <!-- Trust meta strip -->
-        <div class="hero-meta-row" data-reveal="fade" data-reveal-delay="0.6">
+        <div class="hero-meta-row">
           <div class="hero-meta-item"><b>0</b><span>Trackers &amp; SDKs</span></div>
           <div class="hero-meta-divider"></div>
           <div class="hero-meta-item"><b>0ms</b><span>Cloud round-trip</span></div>
@@ -167,7 +158,7 @@
         </div>
 
         <!-- Phone lab -->
-        <div class="phone-hub-wrap" style="margin-top: clamp(56px, 8vw, 96px);" data-reveal="scale" data-reveal-delay="0.2">
+        <div class="phone-hub-wrap" style="margin-top: clamp(56px, 8vw, 96px);">
 
           <div class="phone-tabs-bar" role="tablist" aria-label="App screen preview">
             <button type="button" class="phone-tab-btn active" data-screen="feed" role="tab" aria-selected="true">

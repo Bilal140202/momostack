@@ -1791,6 +1791,7 @@ footer.site-footer {
 /* ============================================================
    SCROLL REVEAL SYSTEM (IO-driven)
    ============================================================ */
+html:not(.js) [data-reveal],
 [data-reveal] {
   opacity: 0;
   transform: translateY(34px);
@@ -1805,6 +1806,12 @@ footer.site-footer {
 [data-reveal="scale"] { transform: scale(0.94); }
 
 [data-reveal].revealed {
+  opacity: 1;
+  transform: none;
+}
+
+/* No JavaScript, or a crawler that never runs the observer: show the content. */
+html:not(.js) [data-reveal] {
   opacity: 1;
   transform: none;
 }
