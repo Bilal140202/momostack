@@ -90,5 +90,5 @@ in [SECURITY.md](SECURITY.md).
 
 ## Licensing
 
-By contributing, you agree that your contributions are licensed under the MIT License
+By contributing to this repository, you agree that your contributions are licensed under the MIT License (the landing page). The Android app is a separate repository under the GPL-3.0
 that covers the project.

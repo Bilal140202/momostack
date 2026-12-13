@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/Bilal140202/momostack/releases/tag/v1.1.2"><img src="https://img.shields.io/badge/Release-v1.1.2-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.1.2"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License MIT"></a>
+  <a href="https://github.com/Bilal140202/momostack-android/blob/main/LICENSE"><img src="https://img.shields.io/badge/App%20licence-GPL--3.0-4F46E5?style=flat-square" alt="App licence GPL-3.0"></a>
+  <a href="https://github.com/Bilal140202/momostack-android"><img src="https://img.shields.io/badge/Source-momostack--android-181717?style=flat-square&logo=github&logoColor=white" alt="App source"></a>
   <a href="https://bilal140202.github.io/momostack/"><img src="https://img.shields.io/badge/Site-GitHub%20Pages-06B6D4?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages"></a>
   <a href="https://ansaribilal.com"><img src="https://img.shields.io/badge/Crafted%20by-Bilal%20Ansari-F43F5E?style=flat-square" alt="Bilal Ansari"></a>
   <img src="https://img.shields.io/badge/Telemetry-No%20analytics%20of%20our%20own-10B981?style=flat-square" alt="No analytics SDK of our own">
@@ -50,8 +51,9 @@ The premise is simple: **your saved knowledge should live on your hardware, in a
 behind no account.** MomoStack is a single ~20 MB APK with no backend of its own, no
 analytics SDKs, no advertising identifiers, and no server-side component at all. Uninstall the app
 tomorrow, lose the internet today, or watch the project vanish next year — your vault is a plain
-SQLite file sitting in your app sandbox either way. Because the project is MIT-licensed, the source
-of truth for your data is the source code itself, auditable line by line.
+SQLite file sitting in your app sandbox either way. The app's source is public under the GPL-3.0 at
+[Bilal140202/momostack-android](https://github.com/Bilal140202/momostack-android), so the source of
+truth for your data is code you can read line by line.
 
 The app is built for developers, researchers, and creators — people whose daily workflow involves
 saving links from Chrome, X, Reddit, YouTube, and Instagram; transcribing screenshots of terminal
@@ -223,7 +225,7 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
 | Architectures | Universal APK: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Play delivers per-device splits from the AAB. |
 | Package size | 50446788 bytes |
 | Signing certificate SHA-256 | `f626934a9843828b4106167174672844529a5ee3c7472982ca6038bb6a13103f` |
-| License | MIT |
+| App licence | GPL-3.0 ([source](https://github.com/Bilal140202/momostack-android)) |
 
 **SHA-256 checksum:**
 
@@ -303,7 +305,7 @@ momostack/
 ├── CONTRIBUTING.md                     # Contribution workflow & standards
 ├── SECURITY.md                         # Security policy & contact
 ├── AGENTS.md                           # Conventions for AI coding agents
-├── LICENSE                             # MIT
+├── LICENSE                             # MIT, for this site only
 └── .gitignore                          # OS/editor artifact exclusions
 ```
 
@@ -338,8 +340,10 @@ Engineered with John Carmack first-principles simplicity by **Bilal Ansari**.
 
 ## License
 
-Licensed under the **MIT License** — see [LICENSE](LICENSE) for the full text.
-Use it, fork it, ship it. Attribution appreciated, never enforced.
+This repository, the landing page, is under the **MIT License**: see [LICENSE](LICENSE).
+The Android app is a separate project under the **GPL-3.0** at
+[Bilal140202/momostack-android](https://github.com/Bilal140202/momostack-android); a fork that
+ships a modified app has to publish its source under the same licence.
 
 ---
 
