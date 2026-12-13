@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Bilal140202/momostack/releases/tag/v1.1.2"><img src="https://img.shields.io/badge/Release-v1.1.2-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.1.2"></a>
-  <a href="https://github.com/Bilal140202/momostack-android/blob/main/LICENSE"><img src="https://img.shields.io/badge/App%20licence-GPL--3.0-4F46E5?style=flat-square" alt="App licence GPL-3.0"></a>
-  <a href="https://github.com/Bilal140202/momostack-android"><img src="https://img.shields.io/badge/Source-momostack--android-181717?style=flat-square&logo=github&logoColor=white" alt="App source"></a>
+  <a href="https://github.com/hamza140202/link-vault/releases/tag/v1.1.3"><img src="https://img.shields.io/badge/Release-v1.1.3-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.1.3"></a>
+  <a href="https://github.com/hamza140202/link-vault/blob/main/LICENSE"><img src="https://img.shields.io/badge/App%20licence-GPL--3.0-4F46E5?style=flat-square" alt="App licence GPL-3.0"></a>
+  <a href="https://github.com/hamza140202/link-vault"><img src="https://img.shields.io/badge/Source-link--vault-181717?style=flat-square&logo=github&logoColor=white" alt="App source"></a>
   <a href="https://bilal140202.github.io/momostack/"><img src="https://img.shields.io/badge/Site-GitHub%20Pages-06B6D4?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages"></a>
   <a href="https://ansaribilal.com"><img src="https://img.shields.io/badge/Crafted%20by-Bilal%20Ansari-F43F5E?style=flat-square" alt="Bilal Ansari"></a>
   <img src="https://img.shields.io/badge/Telemetry-No%20analytics%20of%20our%20own-10B981?style=flat-square" alt="No analytics SDK of our own">
@@ -29,7 +29,7 @@
 - [Design System — Obsidian Editorial](#design-system--obsidian-editorial)
 - [Motion & Interaction Inventory](#motion--interaction-inventory)
 - [What leaves the phone](#what-leaves-the-phone)
-- [Download & Verification (v1.1.2)](#download--verification-v112)
+- [Download & Verification (v1.1.3)](#download--verification-v113)
 - [Running the Site Locally](#running-the-site-locally)
 - [Deployment](#deployment)
 - [Repository Structure](#repository-structure)
@@ -52,7 +52,7 @@ behind no account.** MomoStack is a single ~20 MB APK with no backend of its own
 analytics SDKs, no advertising identifiers, and no server-side component at all. Uninstall the app
 tomorrow, lose the internet today, or watch the project vanish next year — your vault is a plain
 SQLite file sitting in your app sandbox either way. The app's source is public under the GPL-3.0 at
-[Bilal140202/momostack-android](https://github.com/Bilal140202/momostack-android), so the source of
+[hamza140202/link-vault](https://github.com/hamza140202/link-vault), so the source of
 truth for your data is code you can read line by line.
 
 The app is built for developers, researchers, and creators — people whose daily workflow involves
@@ -215,39 +215,43 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
    MomoStack cannot read that copy. Section 02 of the privacy page covers it, and how to switch
    it off.
 
-## Download & Verification (v1.1.2)
+## Download & Verification (v1.1.3)
 
 | Property | Value |
 |----------|-------|
-| Version | `v1.1.2` (versionCode 28) |
+| Version | `v1.1.3` (versionCode 29) |
 | Minimum OS | Android 8.0 (Oreo) |
 | Target | Android 16 (API 36) |
-| Architectures | Universal APK: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Play delivers per-device splits from the AAB. |
-| Package size | 50446788 bytes |
+| Architectures | `momostack-v1.1.3-arm64-v8a.apk` is 64-bit ARM only (20,459,270 bytes). `momostack-release.apk` is universal: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` (50,446,784 bytes). Play delivers per-device splits from the AAB. |
+| Package size | 20,459,270 bytes (64-bit ARM) · 50,446,784 bytes (universal) |
 | Signing certificate SHA-256 | `f626934a9843828b4106167174672844529a5ee3c7472982ca6038bb6a13103f` |
-| App licence | GPL-3.0 ([source](https://github.com/Bilal140202/momostack-android)) |
+| App licence | GPL-3.0 ([source](https://github.com/hamza140202/link-vault)) |
 
 **SHA-256 checksum:**
 
 ```text
-b1cd3660f38d6f7dbef66504f43811795ae9cb32e20086b5299164504627d31a
+# momostack-v1.1.3-arm64-v8a.apk
+e63ee94a09242cf32bc50dcb415c6c965e34420a799d309aec6cf9f8c4fc09ed
+# momostack-release.apk (universal)
+1b091acc6d90a393ce61065e4928fca9f15e409d110ed810c1773b101e47e3e0
 ```
 
 **Verify on Linux / macOS:**
 
 ```bash
-sha256sum momostack-v1.1.2.apk        # Linux
-shasum -a 256 momostack-v1.1.2.apk    # macOS
+sha256sum momostack-v1.1.3-arm64-v8a.apk        # Linux
+shasum -a 256 momostack-v1.1.3-arm64-v8a.apk    # macOS
+# the same two commands work for momostack-release.apk
 ```
 
 **Verify on Windows (PowerShell):**
 
 ```powershell
-Get-FileHash .\momostack-v1.1.2.apk -Algorithm SHA256
+Get-FileHash .\momostack-v1.1.3-arm64-v8a.apk -Algorithm SHA256
 ```
 
 Then grab the APK from the [Download Hub](https://bilal140202.github.io/momostack/download/)
-or the [GitHub Releases](https://github.com/Bilal140202/momostack/releases/tag/v1.1.2) page.
+or the [GitHub Releases](https://github.com/hamza140202/link-vault/releases/tag/v1.1.3) page.
 
 The 1.0.15 build was signed with a key that had been committed to a public repository. Every build
 from 1.1.0 on is signed with the rotated key above, so Android refuses to install one over the
@@ -342,8 +346,12 @@ Engineered with John Carmack first-principles simplicity by **Bilal Ansari**.
 
 This repository, the landing page, is under the **MIT License**: see [LICENSE](LICENSE).
 The Android app is a separate project under the **GPL-3.0** at
-[Bilal140202/momostack-android](https://github.com/Bilal140202/momostack-android); a fork that
+[hamza140202/link-vault](https://github.com/hamza140202/link-vault); a fork that
 ships a modified app has to publish its source under the same licence.
+
+> **Two licences, two things.** The site files in this repository are MIT licensed.
+> The MomoStack app is GPL-3.0. Licence: GPL-3.0.
+> Source: https://github.com/hamza140202/link-vault
 
 ---
 
