@@ -5,7 +5,7 @@
 <h1 align="center">MomoStack</h1>
 
 <p align="center">
-  <strong>The offline-first universal link, OCR, and private notes vault for Android.</strong><br>
+  <strong>MomoStack finds the words inside your screenshots, and keeps a saved page as a PDF you can read offline.</strong><br>
   Captured in one tap. Persisted to local SQLite. Nothing is sent to a MomoStack server.
 </p>
 
