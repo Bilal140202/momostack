@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hamza140202/link-vault/releases/tag/v1.1.3"><img src="https://img.shields.io/badge/Release-v1.1.3-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.1.3"></a>
+  <a href="https://github.com/hamza140202/link-vault/releases/tag/v1.3.0"><img src="https://img.shields.io/badge/Release-v1.3.0-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.3.0"></a>
   <a href="https://github.com/hamza140202/link-vault/blob/main/LICENSE"><img src="https://img.shields.io/badge/App%20licence-GPL--3.0-4F46E5?style=flat-square" alt="App licence GPL-3.0"></a>
   <a href="https://github.com/hamza140202/link-vault"><img src="https://img.shields.io/badge/Source-link--vault-181717?style=flat-square&logo=github&logoColor=white" alt="App source"></a>
   <a href="https://bilal140202.github.io/momostack/"><img src="https://img.shields.io/badge/Site-GitHub%20Pages-06B6D4?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages"></a>
@@ -29,7 +29,7 @@
 - [Design System — Obsidian Editorial](#design-system--obsidian-editorial)
 - [Motion & Interaction Inventory](#motion--interaction-inventory)
 - [What leaves the phone](#what-leaves-the-phone)
-- [Download & Verification (v1.1.3)](#download--verification-v113)
+- [Download & Verification (v1.3.0)](#download--verification-v113)
 - [Running the Site Locally](#running-the-site-locally)
 - [Deployment](#deployment)
 - [Repository Structure](#repository-structure)
@@ -215,43 +215,43 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
    MomoStack cannot read that copy. Section 02 of the privacy page covers it, and how to switch
    it off.
 
-## Download & Verification (v1.1.3)
+## Download & Verification (v1.3.0)
 
 | Property | Value |
 |----------|-------|
-| Version | `v1.1.3` (versionCode 29) |
+| Version | `v1.3.0` (versionCode 32) |
 | Minimum OS | Android 8.0 (Oreo) |
 | Target | Android 16 (API 36) |
-| Architectures | `momostack-v1.1.3-arm64-v8a.apk` is 64-bit ARM only (20,459,270 bytes). `momostack-release.apk` is universal: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` (50,446,784 bytes). Play delivers per-device splits from the AAB. |
-| Package size | 20,459,270 bytes (64-bit ARM) · 50,446,784 bytes (universal) |
+| Architectures | `momostack-v1.3.0-arm64-v8a.apk` is 64-bit ARM only (20,492,230 bytes). `momostack-release.apk` is universal: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` (50,479,744 bytes). Play delivers per-device splits from the AAB. |
+| Package size | 20,492,230 bytes (64-bit ARM) · 50,479,744 bytes (universal) |
 | Signing certificate SHA-256 | `f626934a9843828b4106167174672844529a5ee3c7472982ca6038bb6a13103f` |
 | App licence | GPL-3.0 ([source](https://github.com/hamza140202/link-vault)) |
 
 **SHA-256 checksum:**
 
 ```text
-# momostack-v1.1.3-arm64-v8a.apk
-e63ee94a09242cf32bc50dcb415c6c965e34420a799d309aec6cf9f8c4fc09ed
+# momostack-v1.3.0-arm64-v8a.apk
+c4353c9cb49e5997003d12630c9634f08f731f48609662272f959658602d4eb2
 # momostack-release.apk (universal)
-1b091acc6d90a393ce61065e4928fca9f15e409d110ed810c1773b101e47e3e0
+288db6ee88a1720d7c790aadb8d33b05d2339fd5028f3e1ded5ea3329ad87e89
 ```
 
 **Verify on Linux / macOS:**
 
 ```bash
-sha256sum momostack-v1.1.3-arm64-v8a.apk        # Linux
-shasum -a 256 momostack-v1.1.3-arm64-v8a.apk    # macOS
+sha256sum momostack-v1.3.0-arm64-v8a.apk        # Linux
+shasum -a 256 momostack-v1.3.0-arm64-v8a.apk    # macOS
 # the same two commands work for momostack-release.apk
 ```
 
 **Verify on Windows (PowerShell):**
 
 ```powershell
-Get-FileHash .\momostack-v1.1.3-arm64-v8a.apk -Algorithm SHA256
+Get-FileHash .\momostack-v1.3.0-arm64-v8a.apk -Algorithm SHA256
 ```
 
 Then grab the APK from the [Download Hub](https://bilal140202.github.io/momostack/download/)
-or the [GitHub Releases](https://github.com/hamza140202/link-vault/releases/tag/v1.1.3) page.
+or the [GitHub Releases](https://github.com/hamza140202/link-vault/releases/tag/v1.3.0) page.
 
 The 1.0.15 build was signed with a key that had been committed to a public repository. Every build
 from 1.1.0 on is signed with the rotated key above, so Android refuses to install one over the
