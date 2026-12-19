@@ -27,9 +27,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Dark/light theme toggle for the landing site (dark remains the default).
 - Lighthouse CI workflow with performance budgets.
 - Optional on-device vault export to encrypted JSON for user-controlled backups.
-- Feature-discovery onboarding tour inside the Android app.
 
 ---
+
+## [1.3.0] — 2026-12-19
+
+### Added
+
+- **Auto screenshot capture, restored.** An opt-in toggle brings back automatic capture of new
+  screenshots. Each capture is read with on-device OCR and offered back through a copy-text
+  notification; the image and its text stay on the phone.
+- **Onboarding.** A first-run walkthrough sets up capture and explains the vault before the
+  first link is saved.
+- **Bookmark import.** An exported bookmark file from a browser imports with its folders;
+  anything already saved is skipped instead of duplicated.
+- **Vault Insights.** An overview screen shows item counts, most-saved sites and categories,
+  duplicates to clean up, and the space offline copies take.
+- **Indus Appstore listing.** MomoStack is live at
+  [indusapp.store/lot5plt4](https://indusapp.store/lot5plt4), alongside the signed APK on the
+  [v1.3.0 GitHub Release](https://github.com/hamza140202/link-vault/releases/tag/v1.3.0) (versionCode 32, APK SHA-256 `288db6ee88a1720d7c790aadb8d33b05d2339fd5028f3e1ded5ea3329ad87e89`).
 
 ## [1.1.2] — 2026-12-13
 
@@ -149,4 +165,5 @@ and the complete Obsidian Editorial landing site.
   drag-and-drop fallback if needs change.
 
 [Unreleased]: https://github.com/Bilal140202/momostack/compare/v1.0...HEAD
+[1.3.0]: https://github.com/hamza140202/link-vault/releases/tag/v1.3.0
 [1.0.0]: https://github.com/Bilal140202/momostack/releases/tag/v1.0
