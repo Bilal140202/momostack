@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Bilal140202/momostack/releases/tag/v1.1.2"><img src="https://img.shields.io/badge/Release-v1.1.2-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.1.2"></a>
+  <a href="https://github.com/hamza140202/link-vault/releases/tag/v1.3.0"><img src="https://img.shields.io/badge/Release-v1.3.0-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.3.0"></a>
+  <a href="https://indusapp.store/lot5plt4"><img src="https://img.shields.io/badge/Indus%20Appstore-Get%20MomoStack-06B6D4?style=flat-square&logo=android&logoColor=white" alt="Get MomoStack on the Indus Appstore"></a>
   <a href="https://github.com/Bilal140202/momostack-android/blob/main/LICENSE"><img src="https://img.shields.io/badge/App%20licence-GPL--3.0-4F46E5?style=flat-square" alt="App licence GPL-3.0"></a>
   <a href="https://github.com/Bilal140202/momostack-android"><img src="https://img.shields.io/badge/Source-momostack--android-181717?style=flat-square&logo=github&logoColor=white" alt="App source"></a>
   <a href="https://bilal140202.github.io/momostack/"><img src="https://img.shields.io/badge/Site-GitHub%20Pages-06B6D4?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages"></a>
@@ -29,7 +30,7 @@
 - [Design System — Obsidian Editorial](#design-system--obsidian-editorial)
 - [Motion & Interaction Inventory](#motion--interaction-inventory)
 - [What leaves the phone](#what-leaves-the-phone)
-- [Download & Verification (v1.1.2)](#download--verification-v112)
+- [Download & Verification (v1.3.0)](#download--verification-v130)
 - [Running the Site Locally](#running-the-site-locally)
 - [Deployment](#deployment)
 - [Repository Structure](#repository-structure)
@@ -215,39 +216,40 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
    MomoStack cannot read that copy. Section 02 of the privacy page covers it, and how to switch
    it off.
 
-## Download & Verification (v1.1.2)
+## Download & Verification (v1.3.0)
 
 | Property | Value |
 |----------|-------|
-| Version | `v1.1.2` (versionCode 28) |
+| Version | `v1.3.0` (versionCode 32) |
 | Minimum OS | Android 8.0 (Oreo) |
 | Target | Android 16 (API 36) |
 | Architectures | Universal APK: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Play delivers per-device splits from the AAB. |
-| Package size | 50446788 bytes |
+| Indus Appstore | [https://indusapp.store/lot5plt4](https://indusapp.store/lot5plt4) |
 | Signing certificate SHA-256 | `f626934a9843828b4106167174672844529a5ee3c7472982ca6038bb6a13103f` |
 | App licence | GPL-3.0 ([source](https://github.com/Bilal140202/momostack-android)) |
 
 **SHA-256 checksum:**
 
 ```text
-b1cd3660f38d6f7dbef66504f43811795ae9cb32e20086b5299164504627d31a
+288db6ee88a1720d7c790aadb8d33b05d2339fd5028f3e1ded5ea3329ad87e89
 ```
 
 **Verify on Linux / macOS:**
 
 ```bash
-sha256sum momostack-v1.1.2.apk        # Linux
-shasum -a 256 momostack-v1.1.2.apk    # macOS
+sha256sum momostack-v1.3.0.apk        # Linux
+shasum -a 256 momostack-v1.3.0.apk    # macOS
 ```
 
 **Verify on Windows (PowerShell):**
 
 ```powershell
-Get-FileHash .\momostack-v1.1.2.apk -Algorithm SHA256
+Get-FileHash .\momostack-v1.3.0.apk -Algorithm SHA256
 ```
 
 Then grab the APK from the [Download Hub](https://bilal140202.github.io/momostack/download/)
-or the [GitHub Releases](https://github.com/Bilal140202/momostack/releases/tag/v1.1.2) page.
+or the [GitHub Releases](https://github.com/hamza140202/link-vault/releases/tag/v1.3.0) page, or install MomoStack from the
+[Indus Appstore](https://indusapp.store/lot5plt4).
 
 The 1.0.15 build was signed with a key that had been committed to a public repository. Every build
 from 1.1.0 on is signed with the rotated key above, so Android refuses to install one over the
@@ -313,6 +315,9 @@ momostack/
 
 See [CHANGELOG.md](CHANGELOG.md) for the full history. Current release:
 
+- **v1.3.0** — Auto screenshot capture restored behind an opt-in toggle (on-device OCR with a
+  copy-text notification), first-run onboarding, browser bookmark import, and Vault Insights.
+  Also live on the [Indus Appstore](https://indusapp.store/lot5plt4).
 - **v1.1.2** — Share sheet lists MomoStack once instead of three times, and the screenshot watcher
   stops cleanly when Android 15's six-hour background limit is reached instead of being killed.
 - **v1.1.1** — Android Auto Backup for the vault, and an https save link that opens the app.
