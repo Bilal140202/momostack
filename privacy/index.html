@@ -54,7 +54,7 @@
           ansaribilal.com
         </a>
         <a href="../download/index.html" class="btn-primary" style="padding: 10px 20px; font-size: 0.85rem;">
-          Download v1.1.2
+          Download v1.3.0
         </a>
         <button class="mobile-toggle" aria-label="Toggle navigation menu">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -67,7 +67,7 @@
     <div class="container" style="max-width: 860px;">
 
       <div style="margin-bottom: 56px;">
-        <div class="glass-pill accent" style="margin-bottom: 16px;">Privacy policy · Effective 13 December 2026</div>
+        <div class="glass-pill accent" style="margin-bottom: 16px;">Privacy policy · Effective 19 December 2026</div>
         <h1 style="font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -0.02em;" class="text-gradient">
           What MomoStack does with <em class="serif-accent">your data</em>
         </h1>
@@ -77,8 +77,9 @@
           something leaves the device, in plain words, because those are the only moments that matter.
         </p>
         <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-top: 14px;">
-          Written against the shipped build: package <code>com.momostack.app</code>, versionCode 28,
-          APK SHA-256 <code>b1cd3660f38d6f7dbef66504f43811795ae9cb32e20086b5299164504627d31a</code>. If a future build changes what the app sends or
+          Written against the shipped build: package <code>com.momostack.app</code>, v1.3.0,
+          versionCode 32,
+          APK SHA-256 <code>288db6ee88a1720d7c790aadb8d33b05d2339fd5028f3e1ded5ea3329ad87e89</code>. If a future build changes what the app sends or
           stores, this page changes with it.
         </p>
       </div>
@@ -145,15 +146,28 @@
       </section>
 
       <section style="margin-bottom: 56px;">
-        <div class="eyebrow" style="margin-bottom: 18px;"><b>04</b> — What we never ask for</div>
+        <div class="eyebrow" style="margin-bottom: 18px;"><b>04</b> — What we never ask for, and the one opt-in exception</div>
         <div class="glass-panel" style="padding: 28px;">
-          <p style="color: var(--text-main); line-height: 1.75;">
+          <p style="color: var(--text-main); line-height: 1.75; margin-bottom: 16px;">
             No account, email address or phone number. No analytics SDK of our own. No advertising SDK.
             No location, camera, microphone, contacts, calendar, SMS or call access: none of those
-            permissions are declared in the app. No access to your photo library either, which is why
-            a screenshot reaches MomoStack by sharing it to the app or by picking it with Android's
-            own photo picker, both of which hand over only the one image you chose. No reading of your
-            clipboard except when you tap copy.
+            permissions are declared in the app. No reading of your clipboard except when you tap copy.
+          </p>
+          <p style="color: var(--text-muted); line-height: 1.75; margin-bottom: 16px;">
+            <strong style="color: var(--text-main);">Auto screenshot capture is off by default.</strong>
+            It only starts if you turn on its toggle in the Screenshot Vault, and the photo-library
+            permission (<code>READ_MEDIA_IMAGES</code>, or <code>READ_EXTERNAL_STORAGE</code> on
+            Android 12 and older) is requested only at that moment, never before. From then on, a
+            foreground watcher service notices screenshots you take after enabling it: a watermark
+            recorded at enable time means older screenshots are never read or backfilled. Each new
+            screenshot is transcribed with on-device OCR, stored in the Screenshot Vault, and offered
+            back through a copy-text notification. The image and its text stay on your phone.
+          </p>
+          <p style="color: var(--text-muted); line-height: 1.75;">
+            It is fully reversible: turn the toggle off, or revoke the permission in Android settings,
+            and the watcher stops. With the toggle off, a screenshot reaches MomoStack only by sharing
+            it to the app or by picking it with Android's own photo picker, both of which hand over
+            only the one image you chose.
           </p>
         </div>
       </section>
@@ -166,8 +180,11 @@
             <tbody>
               <tr><td><code>INTERNET</code></td><td>Fetch the page or the platform metadata for a link you chose to save, and download a page you chose to archive.</td></tr>
               <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Know whether a connection exists before trying, so saving works offline instead of failing.</td></tr>
-              <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show the screenshot watcher's notice, which also tells you when it is running.</td></tr>
-              <tr><td><code>FOREGROUND_SERVICE</code></td><td>Used by the app's background work queue when Android requires a queued job, such as resolving a saved link, to finish in the foreground. It is not a screenshot watcher: that service is gone.</td></tr>
+              <tr><td><code>POST_NOTIFICATIONS</code></td><td>Asked on first launch. Shows the screenshot watcher's persistent notice while auto capture is on, and the copy-text notification after a capture is transcribed.</td></tr>
+              <tr><td><code>READ_MEDIA_IMAGES</code></td><td>Notice new screenshots for auto capture. Requested only when you turn on the opt-in toggle in the Screenshot Vault; never requested while it stays off.</td></tr>
+              <tr><td><code>READ_EXTERNAL_STORAGE</code> (maxSdkVersion 32)</td><td>The same auto-capture access on Android 12 and older, where <code>READ_MEDIA_IMAGES</code> does not exist. Not declared for newer Android versions.</td></tr>
+              <tr><td><code>FOREGROUND_SERVICE</code></td><td>Run the screenshot watcher as a foreground service while auto capture is on, so Android shows it running instead of it working invisibly.</td></tr>
+              <tr><td><code>FOREGROUND_SERVICE_DATA_SYNC</code></td><td>Declares the watcher's foreground-service type (data sync), which Android requires for a service that watches for new media.</td></tr>
               <tr><td><code>WAKE_LOCK</code></td><td>Finish a transcription or an archive download if the screen turns off mid-way.</td></tr>
               <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restart the watcher after a reboot, if you had it switched on.</td></tr>
             </tbody>
@@ -243,7 +260,7 @@
         <h4>Product</h4>
         <ul>
           <li><a href="../features/index.html">Feature Specs</a></li>
-          <li><a href="../download/index.html">Download v1.1.2</a></li>
+          <li><a href="../download/index.html">Download v1.3.0</a></li>
           <li><a href="index.html">Privacy Policy</a></li>
           <li><a href="../docs/index.html">User Guide</a></li>
         </ul>
