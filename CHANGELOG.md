@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Stale v1.1.2 labels and privacy policy.** The About, Documentation, Features and Privacy
+  pages still offered "Download v1.1.2"; they now point at v1.3.0. The privacy policy is
+  rewritten against the v1.3.0 build (versionCode 32): auto screenshot capture is documented as
+  the opt-in, off-by-default watcher it is, with its real permission set
+  (`READ_MEDIA_IMAGES`, `READ_EXTERNAL_STORAGE` up to SDK 32, `FOREGROUND_SERVICE`,
+  `FOREGROUND_SERVICE_DATA_SYNC`, `POST_NOTIFICATIONS`) instead of the removed-watcher wording
+  from v1.1.2.
+
 - **Download distribution.** The Download Hub previously pointed at a non-existent
   `v1.0.0` release tag, producing 404s, and displayed the SHA-256 of an empty string as
   a placeholder checksum. The official signed universal APK
