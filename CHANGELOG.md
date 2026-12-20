@@ -38,6 +38,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.3.1] — 2026-12-20
+
+### Fixed
+
+- **Notification permission.** Requested after onboarding dismissal instead of racing the
+  welcome dialog, with a persistent Grant banner in Screenshot Vault and Settings (Open
+  Settings fallback when permanently denied) and requested alongside photo permission when
+  enabling auto-capture.
+
+### Added
+
+- **Extracted URLs.** Screenshot detail lists every URL found in the OCR text, each in its
+  own block with Copy and Open buttons.
+- **“Saved to MomoStack” popup** for auto-captured screenshots, matching shared links, with
+  Copy Text action.
+- **Momo notification icon** — white Momo silhouette status-bar icon on all notifications.
+- Release: [v1.3.1 GitHub Release](https://github.com/hamza140202/link-vault/releases/tag/v1.3.1)
+  (versionCode 33, APK SHA-256 `dafa8f70e9af7c712a399e553aedf3ef58062b10c2db67600ad1c6464f0837f4`).
+
 ## [1.3.0] — 2026-12-19
 
 ### Added
@@ -173,5 +192,6 @@ and the complete Obsidian Editorial landing site.
   drag-and-drop fallback if needs change.
 
 [Unreleased]: https://github.com/Bilal140202/momostack/compare/v1.0...HEAD
+[1.3.1]: https://github.com/hamza140202/link-vault/releases/tag/v1.3.1
 [1.3.0]: https://github.com/hamza140202/link-vault/releases/tag/v1.3.0
 [1.0.0]: https://github.com/Bilal140202/momostack/releases/tag/v1.0
