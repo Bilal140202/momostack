@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hamza140202/link-vault/releases/tag/v1.3.0"><img src="https://img.shields.io/badge/Release-v1.3.0-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.3.0"></a>
+  <a href="https://github.com/hamza140202/link-vault/releases/tag/v1.3.1"><img src="https://img.shields.io/badge/Release-v1.3.1-4F46E5?style=flat-square&logo=android&logoColor=white" alt="Release v1.3.1"></a>
   <a href="https://indusapp.store/lot5plt4"><img src="https://img.shields.io/badge/Indus%20Appstore-Get%20MomoStack-06B6D4?style=flat-square&logo=android&logoColor=white" alt="Get MomoStack on the Indus Appstore"></a>
   <a href="https://github.com/Bilal140202/momostack-android/blob/main/LICENSE"><img src="https://img.shields.io/badge/App%20licence-GPL--3.0-4F46E5?style=flat-square" alt="App licence GPL-3.0"></a>
   <a href="https://github.com/Bilal140202/momostack-android"><img src="https://img.shields.io/badge/Source-momostack--android-181717?style=flat-square&logo=github&logoColor=white" alt="App source"></a>
@@ -30,7 +30,7 @@
 - [Design System — Obsidian Editorial](#design-system--obsidian-editorial)
 - [Motion & Interaction Inventory](#motion--interaction-inventory)
 - [What leaves the phone](#what-leaves-the-phone)
-- [Download & Verification (v1.3.0)](#download--verification-v130)
+- [Download & Verification (v1.3.1)](#download--verification-v131)
 - [Running the Site Locally](#running-the-site-locally)
 - [Deployment](#deployment)
 - [Repository Structure](#repository-structure)
@@ -216,11 +216,11 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
    MomoStack cannot read that copy. Section 02 of the privacy page covers it, and how to switch
    it off.
 
-## Download & Verification (v1.3.0)
+## Download & Verification (v1.3.1)
 
 | Property | Value |
 |----------|-------|
-| Version | `v1.3.0` (versionCode 32) |
+| Version | `v1.3.1` (versionCode 33) |
 | Minimum OS | Android 8.0 (Oreo) |
 | Target | Android 16 (API 36) |
 | Architectures | Universal APK: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Play delivers per-device splits from the AAB. |
@@ -231,24 +231,24 @@ system. Every effect degrades gracefully: touch devices skip hover physics, and
 **SHA-256 checksum:**
 
 ```text
-288db6ee88a1720d7c790aadb8d33b05d2339fd5028f3e1ded5ea3329ad87e89
+dafa8f70e9af7c712a399e553aedf3ef58062b10c2db67600ad1c6464f0837f4
 ```
 
 **Verify on Linux / macOS:**
 
 ```bash
-sha256sum momostack-v1.3.0.apk        # Linux
-shasum -a 256 momostack-v1.3.0.apk    # macOS
+sha256sum momostack-v1.3.1.apk        # Linux
+shasum -a 256 momostack-v1.3.1.apk    # macOS
 ```
 
 **Verify on Windows (PowerShell):**
 
 ```powershell
-Get-FileHash .\momostack-v1.3.0.apk -Algorithm SHA256
+Get-FileHash .\momostack-v1.3.1.apk -Algorithm SHA256
 ```
 
 Then grab the APK from the [Download Hub](https://bilal140202.github.io/momostack/download/)
-or the [GitHub Releases](https://github.com/hamza140202/link-vault/releases/tag/v1.3.0) page, or install MomoStack from the
+or the [GitHub Releases](https://github.com/hamza140202/link-vault/releases/tag/v1.3.1) page, or install MomoStack from the
 [Indus Appstore](https://indusapp.store/lot5plt4).
 
 The 1.0.15 build was signed with a key that had been committed to a public repository. Every build
@@ -315,6 +315,7 @@ momostack/
 
 See [CHANGELOG.md](CHANGELOG.md) for the full history. Current release:
 
+- **v1.3.1** — Notification permission fix, Extracted URLs in screenshot detail, “Saved to MomoStack” popup, Momo notification icon.
 - **v1.3.0** — Auto screenshot capture restored behind an opt-in toggle (on-device OCR with a
   copy-text notification), first-run onboarding, browser bookmark import, and Vault Insights.
   Also live on the [Indus Appstore](https://indusapp.store/lot5plt4).
