@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MomoStack — search inside your screenshots, save pages as PDFs (Android)</title>
-  <meta name="description" content="MomoStack searches the words inside your screenshots and saves a web page as a PDF you can read offline. Links, screenshots and notes stay in a local SQLite file on the phone.">
+  <title>MomoStack — Offline-First Link, OCR & Notes Vault for Android</title>
+  <meta name="description" content="Capture links, transcribe screenshots with on-device OCR, archive articles as offline PDFs, and write private notes — 100% local SQLite, zero cloud, zero tracking.">
   <meta name="keywords" content="MomoStack, LinkVault, offline-first, Android, OCR vault, bookmark manager, offline PDF, private notes, Bilal Ansari">
   <meta name="author" content="Bilal Ansari">
   <meta name="theme-color" content="#05060A">
@@ -21,7 +21,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MomoStack — Your Brain's Offline Vault">
-  <meta name="twitter:description" content="MomoStack searches the words inside your screenshots and saves a web page as a PDF you can read offline. Android, local only.">
+  <meta name="twitter:description" content="Offline-first link, OCR & notes vault for Android. Zero cloud. Zero tracking.">
   <meta name="twitter:image" content="https://bilal140202.github.io/momostack/assets/video/poster.jpg">
 
   <link rel="icon" type="image/svg+xml" href="assets/branding/momo_master_icon.svg">
@@ -35,10 +35,10 @@
     "name": "MomoStack",
     "operatingSystem": "Android 8.0+",
     "applicationCategory": "UtilitiesApplication",
-    "softwareVersion": "1.0.0",
+    "softwareVersion": "1.3.1",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "author": { "@type": "Person", "name": "Bilal Ansari", "url": "https://ansaribilal.com" },
-    "description": "MomoStack searches the words inside your screenshots and saves a web page as a PDF you can read offline. Local SQLite, no account, no analytics SDK, no ads."
+    "description": "Offline-first link, OCR and private notes vault for Android. Local SQLite, no account, no analytics SDK, no ads."
   }
   </script>
 
@@ -125,21 +125,24 @@
         </div>
 
         <h1 class="hero-headline display-xl">
-          <span class="split-line">Find a word that only ever existed in a <em class="serif-accent text-gradient-coral">screenshot</em>.</span>
-          <span class="split-line text-shimmer">Keep the page as a PDF you can read offline.</span>
+          <span class="split-line">Your brain's <em class="serif-accent text-gradient-coral">offline</em> vault.</span>
+          <span class="split-line text-shimmer">Captured at zero latency.</span>
         </h1>
 
         <p class="lead" style="max-width: 680px; margin: 0 auto 40px;">
-          MomoStack reads the text inside your screenshots on the phone, so a word that only ever
-          appeared in a picture is still findable later, and it saves a web page as a PDF you can open
-          with no connection. Links, screenshots and notes live in one local SQLite file that no server,
-          subscription, or shutdown can take from you.
+          Never lose another article, video, receipt, or code snippet. Share-sheet capture in one tap,
+          on-device OCR, offline PDF archival, and private notes — persisted to a local SQLite vault
+          that no server, subscription, or shutdown can ever take from you.
         </p>
 
         <div style="display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap;">
           <a href="download/index.html" class="btn-primary" data-magnetic style="font-size: 1rem; padding: 18px 36px;">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
             Download the APK — Free
+          </a>
+          <a href="https://indusapp.store/lot5plt4" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-magnetic style="font-size: 1rem; padding: 18px 30px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            Get it on Indus Appstore
           </a>
           <a href="#film" class="btn-secondary" data-magnetic style="font-size: 1rem; padding: 18px 30px;">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
@@ -164,23 +167,23 @@
           <div class="phone-tabs-bar" role="tablist" aria-label="App screen preview">
             <button type="button" class="phone-tab-btn active" data-screen="feed" role="tab" aria-selected="true">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-              Feed
+              Library
             </button>
             <button type="button" class="phone-tab-btn" data-screen="ocr" role="tab" aria-selected="false">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
-              OCR
+              Screenshots
             </button>
             <button type="button" class="phone-tab-btn" data-screen="notes" role="tab" aria-selected="false">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5L15.5 3Z"/><path d="M15 3v6h6"/></svg>
-              Notes
+              Insights
             </button>
             <button type="button" class="phone-tab-btn" data-screen="pdf" role="tab" aria-selected="false">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M13.5 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9.5L13.5 3Z"/><path d="M13 3v6h7"/></svg>
-              PDF
+              Backup
             </button>
             <button type="button" class="phone-tab-btn" data-screen="vaults" role="tab" aria-selected="false">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-              Vaults
+              Categories
             </button>
           </div>
 
@@ -207,7 +210,7 @@
 
             <div class="phone-device-frame" id="phoneFrame">
               <div class="phone-device-inner">
-                <img id="heroPhoneScreen" src="assets/screenshots/01_home_capture.png" width="380" height="823" alt="MomoStack universal link feed screen" fetchpriority="high">
+                <img id="heroPhoneScreen" src="assets/screenshots/v131-01-home.png" width="779" height="1134" alt="MomoStack home screen on the 1.3.1 build: links saved from the share sheet, each titled and filed" fetchpriority="high">
               </div>
             </div>
           </div>
@@ -390,7 +393,7 @@
               </p>
             </div>
             <div style="margin-top: 30px; display: flex; justify-content: center; position: relative; z-index: 2;">
-              <img src="assets/screenshots/01_home_capture.png" alt="MomoStack universal link feed" width="300" loading="lazy" style="max-height: 380px; width: auto; border-radius: 20px; box-shadow: 0 24px 50px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
+              <img src="assets/screenshots/v131-01-home.png" alt="MomoStack library: links saved from the share sheet" width="300" loading="lazy" style="max-height: 380px; width: auto; border-radius: 20px; box-shadow: 0 24px 50px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
             </div>
           </div>
 
@@ -407,7 +410,7 @@
               </p>
             </div>
             <div style="margin-top: 26px; text-align: center; position: relative; z-index: 2;">
-              <img src="assets/screenshots/03_screenshot_vault.png" alt="Screenshot OCR vault" width="220" loading="lazy" style="max-height: 320px; width: auto; border-radius: 18px; margin: 0 auto; box-shadow: 0 18px 40px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
+              <img src="assets/screenshots/v131-02-screenshot-search.png" alt="Searching the words inside saved screenshots" width="220" loading="lazy" style="max-height: 320px; width: auto; border-radius: 18px; margin: 0 auto; box-shadow: 0 18px 40px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
             </div>
           </div>
 
@@ -416,15 +419,16 @@
               <div class="bento-ico" style="background: rgba(16, 185, 129, 0.13); color: #6EE7B7;">
                 <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5L15.5 3Z"/><path d="M15 3v6h6"/><path d="M9 13h6M9 17h4"/></svg>
               </div>
-              <div class="section-index" style="margin-bottom: 10px;">03 / Scratchpad</div>
-              <h3 style="margin-bottom: 12px;">1-tap copy notes</h3>
+              <div class="section-index" style="margin-bottom: 10px;">03 / Vault Insights</div>
+              <h3 style="margin-bottom: 12px;">Know what you have collected</h3>
               <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.6;">
-                Zero-friction note list with instant clipboard access, a full-screen focus editor,
-                and category tagging. Keystrokes land with zero sync latency.
+                One screen counts it all: links, notes, screenshots and offline copies, the sites and
+                categories you save most, duplicates worth cleaning up, and the space those PDFs take.
+                Computed on the phone, never uploaded.
               </p>
             </div>
             <div style="margin-top: 26px; text-align: center; position: relative; z-index: 2;">
-              <img src="assets/screenshots/04_notes_page.png" alt="Private notes list" width="220" loading="lazy" style="max-height: 320px; width: auto; border-radius: 18px; margin: 0 auto; box-shadow: 0 18px 40px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
+              <img src="assets/screenshots/v131-04-insights.png" alt="Vault Insights: counts, most saved sites, duplicates" width="220" loading="lazy" style="max-height: 320px; width: auto; border-radius: 18px; margin: 0 auto; box-shadow: 0 18px 40px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
             </div>
           </div>
 
@@ -442,8 +446,8 @@
               </p>
             </div>
             <div style="margin-top: 30px; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; position: relative; z-index: 2;">
-              <img src="assets/screenshots/02_link_detail.png" alt="Long-press action sheet" width="260" loading="lazy" style="max-height: 340px; width: auto; border-radius: 18px; box-shadow: 0 24px 50px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
-              <img src="assets/screenshots/06_categories_vault.png" alt="13 category vaults" width="260" loading="lazy" style="max-height: 340px; width: auto; border-radius: 18px; box-shadow: 0 24px 50px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
+              <img src="assets/screenshots/v131-03-categories.png" alt="Thirteen category vaults with saved counts" width="260" loading="lazy" style="max-height: 340px; width: auto; border-radius: 18px; box-shadow: 0 24px 50px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
+              <img src="assets/screenshots/v131-05-backup-import.png" alt="Backup, restore and browser bookmark import" width="260" loading="lazy" style="max-height: 340px; width: auto; border-radius: 18px; box-shadow: 0 24px 50px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.1);">
             </div>
           </div>
 
@@ -630,7 +634,7 @@
                 Nothing. Your vault is a plain SQLite database inside your app's private storage, with no server-side
                 component, no proprietary sync format, and no account tether. The app keeps working forever, APK or not —
                 and because the app is GPL-3.0 with its source public at
-                <a href="https://github.com/hamza140202/link-vault" target="_blank" rel="noopener noreferrer">hamza140202/link-vault</a>,
+                <a href="https://github.com/Bilal140202/momostack-android" target="_blank" rel="noopener noreferrer">Bilal140202/momostack-android</a>,
                 anyone can fork and continue it. A fork that ships a modified version has to publish
                 its changes under the same licence, so it cannot be taken closed.
               </div>
@@ -686,36 +690,35 @@
       </div>
     </section>
 
-    <!-- ============ 07b · REAL SCREENS FROM 1.1.0 ============ -->
+    <!-- ============ 07b · REAL SCREENS FROM 1.3.1 ============ -->
     <section class="section" id="screens" style="padding-top: 0;">
       <div class="container">
         <div class="section-head" data-reveal>
           <div class="eyebrow"><b>08</b> — Captured on a device</div>
           <h2 class="display-lg">The app, as it <em class="serif-accent">actually runs.</em></h2>
-          <p class="lead">Five screens from the app, captured on an Android emulator by the release pipeline itself. No mockups, no retouching.</p>
+          <p class="lead">Five screens from the 1.3.1 build, captured from the app itself. No mockups, no retouching.</p>
         </div>
 
         <div class="screens-grid" data-reveal data-reveal-delay="80">
           <figure class="screen-card">
-            <img src="assets/screenshots/v112/01-home.png" alt="Home feed with four saved links, each with its title, preview image and category" width="1080" height="1920" loading="lazy">
-            <figcaption>Home: links saved from the share sheet, titled and filed automatically</figcaption>
+            <img src="assets/screenshots/v131-01-home.png" alt="Home screen with saved links, a note and a link waiting for its preview, each with its category" width="779" height="1134" loading="lazy">
+            <figcaption>Home: links saved from the share sheet, titled and filed by themselves</figcaption>
           </figure>
           <figure class="screen-card">
-            <img src="assets/screenshots/v112/02-links.png" alt="Scrolling the saved link list" width="1080" height="1920" loading="lazy">
-            <figcaption>The list, with the actions on each card</figcaption>
+            <img src="assets/screenshots/v131-02-screenshot-search.png" alt="Searching text inside screenshots, with the matched line and word count on each result" width="779" height="1134" loading="lazy">
+            <figcaption>Search the words inside a screenshot, then copy them out</figcaption>
           </figure>
           <figure class="screen-card">
-            <img src="assets/screenshots/v112/03-categories.png" alt="Thirteen category vaults with saved counts" width="1080" height="1920" loading="lazy">
+            <img src="assets/screenshots/v131-03-categories.png" alt="Thirteen category vaults with the number of saved items in each" width="779" height="1134" loading="lazy">
             <figcaption>Thirteen vaults, filled as you save</figcaption>
           </figure>
-          
           <figure class="screen-card">
-            <img src="assets/screenshots/v112/05-settings.png" alt="Settings screen showing the real app version" width="1080" height="1920" loading="lazy">
-            <figcaption>Settings, reporting the build's own version</figcaption>
+            <img src="assets/screenshots/v131-04-insights.png" alt="Vault Insights: links, notes, screenshots, favourites, archived pages, offline PDFs, duplicates and most saved sites" width="779" height="1134" loading="lazy">
+            <figcaption>Vault Insights: what you have collected, counted on the phone</figcaption>
           </figure>
           <figure class="screen-card">
-            <img src="assets/screenshots/v112/06-360dp.png" alt="The same home screen on a 360dp-wide phone" width="1080" height="1920" loading="lazy">
-            <figcaption>The same screen at 360dp, the narrowest common phone width</figcaption>
+            <img src="assets/screenshots/v131-05-backup-import.png" alt="Backup and Restore screen with one-tap backup, retrieve on any device, and browser bookmark import" width="779" height="1134" loading="lazy">
+            <figcaption>One-tap backup, retrieve on a new phone, and browser bookmarks imported</figcaption>
           </figure>
         </div>
       </div>
@@ -757,14 +760,18 @@
           </h2>
 
           <p class="lead" style="max-width: 520px; margin: 0 auto 38px;">
-            Install MomoStack v1.3.1 directly onto your Android device.
-            Pure speed. Infinite privacy. Zero monthly fees — forever.
+            Install MomoStack v1.3.1 directly onto your Android device, or get it on the Indus Appstore.
+            New in v1.3.1: notification permission fix, Extracted URLs in screenshot detail, “Saved to MomoStack” popup, and Momo notification icon.
           </p>
 
           <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 36px;">
             <a href="download/index.html" class="btn-primary" data-magnetic style="font-size: 1rem; padding: 17px 34px;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
               Go to the download hub
+            </a>
+            <a href="https://indusapp.store/lot5plt4" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-magnetic style="font-size: 1rem; padding: 17px 30px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              Get it on Indus Appstore
             </a>
             <a href="docs/index.html" class="btn-secondary" style="font-size: 1rem; padding: 17px 30px;">
               Read the setup guide
@@ -774,8 +781,8 @@
           <div style="max-width: 560px; margin: 0 auto;">
             <div class="code-box">
               <span>SHA-256</span>
-              <code>dc173db6298323b22b6abd67f5d5a5a83d0d08070d35aa0500f31379bb189e53</code>
-              <button class="copy-btn" data-copy="dc173db6298323b22b6abd67f5d5a5a83d0d08070d35aa0500f31379bb189e53">Copy</button>
+              <code>dafa8f70e9af7c712a399e553aedf3ef58062b10c2db67600ad1c6464f0837f4</code>
+              <button class="copy-btn" data-copy="dafa8f70e9af7c712a399e553aedf3ef58062b10c2db67600ad1c6464f0837f4">Copy</button>
             </div>
           </div>
 
@@ -794,7 +801,7 @@
           <span style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: #FFFFFF;">MomoStack</span>
         </div>
         <p>
-          Searches the words inside your screenshots, and saves a web page as a PDF you can read offline.
+          The offline-first universal link, OCR, and private notes vault for Android.
           Engineered with first-principles simplicity by Bilal Ansari.
         </p>
         <div class="footer-status"><i></i><span>All systems offline — by design</span></div>
@@ -825,7 +832,7 @@
         <ul>
           <li><a href="https://ansaribilal.com" target="_blank" rel="noopener noreferrer">Bilal Ansari — Portfolio</a></li>
           <li><a href="about/index.html">The Momo story</a></li>
-          <li><a href="https://github.com/hamza140202/link-vault/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">App source &amp; licence (GPL-3.0)</a></li>
+          <li><a href="https://github.com/Bilal140202/momostack-android/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">App source &amp; licence (GPL-3.0)</a></li>
         </ul>
       </div>
 
