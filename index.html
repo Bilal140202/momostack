@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MomoStack — Offline-First Link, OCR & Notes Vault for Android</title>
-  <meta name="description" content="Capture links, transcribe screenshots with on-device OCR, archive articles as offline PDFs, and write private notes — 100% local SQLite, zero cloud, zero tracking.">
+  <title>MomoStack — search inside your screenshots, save pages as PDFs (Android)</title>
+  <meta name="description" content="MomoStack searches the words inside your screenshots and saves a web page as a PDF you can read offline. Links, screenshots and notes stay in a local SQLite file on the phone.">
   <meta name="keywords" content="MomoStack, LinkVault, offline-first, Android, OCR vault, bookmark manager, offline PDF, private notes, Bilal Ansari">
   <meta name="author" content="Bilal Ansari">
   <meta name="theme-color" content="#05060A">
@@ -21,7 +21,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MomoStack — Your Brain's Offline Vault">
-  <meta name="twitter:description" content="Offline-first link, OCR & notes vault for Android. Zero cloud. Zero tracking.">
+  <meta name="twitter:description" content="MomoStack searches the words inside your screenshots and saves a web page as a PDF you can read offline. Android, local only.">
   <meta name="twitter:image" content="https://bilal140202.github.io/momostack/assets/video/poster.jpg">
 
   <link rel="icon" type="image/svg+xml" href="assets/branding/momo_master_icon.svg">
@@ -38,7 +38,7 @@
     "softwareVersion": "1.3.1",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "author": { "@type": "Person", "name": "Bilal Ansari", "url": "https://ansaribilal.com" },
-    "description": "Offline-first link, OCR and private notes vault for Android. Local SQLite, no account, no analytics SDK, no ads."
+    "description": "MomoStack searches the words inside your screenshots and saves a web page as a PDF you can read offline. Local SQLite, no account, no analytics SDK, no ads."
   }
   </script>
 
@@ -125,24 +125,21 @@
         </div>
 
         <h1 class="hero-headline display-xl">
-          <span class="split-line">Your brain's <em class="serif-accent text-gradient-coral">offline</em> vault.</span>
-          <span class="split-line text-shimmer">Captured at zero latency.</span>
+          <span class="split-line">Find a word that only ever existed in a <em class="serif-accent text-gradient-coral">screenshot</em>.</span>
+          <span class="split-line text-shimmer">Keep the page as a PDF you can read offline.</span>
         </h1>
 
         <p class="lead" style="max-width: 680px; margin: 0 auto 40px;">
-          Never lose another article, video, receipt, or code snippet. Share-sheet capture in one tap,
-          on-device OCR, offline PDF archival, and private notes — persisted to a local SQLite vault
-          that no server, subscription, or shutdown can ever take from you.
+          MomoStack reads the text inside your screenshots on the phone, so a word that only ever
+          appeared in a picture is still findable later, and it saves a web page as a PDF you can open
+          with no connection. Links, screenshots and notes live in one local SQLite file that no server,
+          subscription, or shutdown can take from you.
         </p>
 
         <div style="display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap;">
           <a href="download/index.html" class="btn-primary" data-magnetic style="font-size: 1rem; padding: 18px 36px;">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
             Download the APK — Free
-          </a>
-          <a href="https://indusapp.store/lot5plt4" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-magnetic style="font-size: 1rem; padding: 18px 30px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-            Get it on Indus Appstore
           </a>
           <a href="#film" class="btn-secondary" data-magnetic style="font-size: 1rem; padding: 18px 30px;">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
@@ -634,7 +631,7 @@
                 Nothing. Your vault is a plain SQLite database inside your app's private storage, with no server-side
                 component, no proprietary sync format, and no account tether. The app keeps working forever, APK or not —
                 and because the app is GPL-3.0 with its source public at
-                <a href="https://github.com/Bilal140202/momostack-android" target="_blank" rel="noopener noreferrer">Bilal140202/momostack-android</a>,
+                <a href="https://github.com/hamza140202/link-vault" target="_blank" rel="noopener noreferrer">hamza140202/link-vault</a>,
                 anyone can fork and continue it. A fork that ships a modified version has to publish
                 its changes under the same licence, so it cannot be taken closed.
               </div>
@@ -696,7 +693,7 @@
         <div class="section-head" data-reveal>
           <div class="eyebrow"><b>08</b> — Captured on a device</div>
           <h2 class="display-lg">The app, as it <em class="serif-accent">actually runs.</em></h2>
-          <p class="lead">Five screens from the 1.3.1 build, captured from the app itself. No mockups, no retouching.</p>
+          <p class="lead">Five screens from the app, captured on an Android emulator by the release pipeline itself. No mockups, no retouching.</p>
         </div>
 
         <div class="screens-grid" data-reveal data-reveal-delay="80">
@@ -760,18 +757,14 @@
           </h2>
 
           <p class="lead" style="max-width: 520px; margin: 0 auto 38px;">
-            Install MomoStack v1.3.1 directly onto your Android device, or get it on the Indus Appstore.
-            New in v1.3.1: notification permission fix, Extracted URLs in screenshot detail, “Saved to MomoStack” popup, and Momo notification icon.
+            Install MomoStack v1.3.1 directly onto your Android device.
+            Pure speed. Infinite privacy. Zero monthly fees — forever.
           </p>
 
           <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 36px;">
             <a href="download/index.html" class="btn-primary" data-magnetic style="font-size: 1rem; padding: 17px 34px;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
               Go to the download hub
-            </a>
-            <a href="https://indusapp.store/lot5plt4" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-magnetic style="font-size: 1rem; padding: 17px 30px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-              Get it on Indus Appstore
             </a>
             <a href="docs/index.html" class="btn-secondary" style="font-size: 1rem; padding: 17px 30px;">
               Read the setup guide
@@ -781,8 +774,8 @@
           <div style="max-width: 560px; margin: 0 auto;">
             <div class="code-box">
               <span>SHA-256</span>
-              <code>dafa8f70e9af7c712a399e553aedf3ef58062b10c2db67600ad1c6464f0837f4</code>
-              <button class="copy-btn" data-copy="dafa8f70e9af7c712a399e553aedf3ef58062b10c2db67600ad1c6464f0837f4">Copy</button>
+              <code>dc173db6298323b22b6abd67f5d5a5a83d0d08070d35aa0500f31379bb189e53</code>
+              <button class="copy-btn" data-copy="dc173db6298323b22b6abd67f5d5a5a83d0d08070d35aa0500f31379bb189e53">Copy</button>
             </div>
           </div>
 
@@ -801,7 +794,7 @@
           <span style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: #FFFFFF;">MomoStack</span>
         </div>
         <p>
-          The offline-first universal link, OCR, and private notes vault for Android.
+          Searches the words inside your screenshots, and saves a web page as a PDF you can read offline.
           Engineered with first-principles simplicity by Bilal Ansari.
         </p>
         <div class="footer-status"><i></i><span>All systems offline — by design</span></div>
@@ -832,7 +825,7 @@
         <ul>
           <li><a href="https://ansaribilal.com" target="_blank" rel="noopener noreferrer">Bilal Ansari — Portfolio</a></li>
           <li><a href="about/index.html">The Momo story</a></li>
-          <li><a href="https://github.com/Bilal140202/momostack-android/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">App source &amp; licence (GPL-3.0)</a></li>
+          <li><a href="https://github.com/hamza140202/link-vault/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">App source &amp; licence (GPL-3.0)</a></li>
         </ul>
       </div>
 
