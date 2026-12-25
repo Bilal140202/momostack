@@ -358,3 +358,8 @@ ships a modified app has to publish its source under the same licence.
 **Completed project** — verified in the portfolio audit of **7 November 2026** (README, codebase and project state reviewed).
 
 _Last verified: 7 November 2026_
+
+
+---
+
+Built and maintained with help from [Muse](https://muse.ai/join), my personal AI agent — try it via my invite (referral code `1RPZ2J`; redeem in Settings within 48 hours of joining and we both get 1 billion Muse tokens).
