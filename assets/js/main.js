@@ -361,11 +361,11 @@
     const frame = document.getElementById('phoneFrame');
 
     const screens = {
-      feed:   { img: 'assets/screenshots/01_home_capture.png',    glow: 'rgba(99, 102, 241, 0.4)' },
-      ocr:    { img: 'assets/screenshots/03_screenshot_vault.png', glow: 'rgba(244, 63, 94, 0.4)' },
-      notes:  { img: 'assets/screenshots/04_notes_page.png',       glow: 'rgba(16, 185, 129, 0.4)' },
-      pdf:    { img: 'assets/screenshots/02_link_detail.png',      glow: 'rgba(245, 158, 11, 0.4)' },
-      vaults: { img: 'assets/screenshots/06_categories_vault.png', glow: 'rgba(6, 182, 212, 0.4)' }
+      feed:   { img: 'assets/screenshots/v131-01-home.png',               glow: 'rgba(99, 102, 241, 0.4)' },
+      ocr:    { img: 'assets/screenshots/v131-02-screenshot-search.png',  glow: 'rgba(244, 63, 94, 0.4)' },
+      notes:  { img: 'assets/screenshots/v131-04-insights.png',           glow: 'rgba(16, 185, 129, 0.4)' },
+      pdf:    { img: 'assets/screenshots/v131-05-backup-import.png',      glow: 'rgba(245, 158, 11, 0.4)' },
+      vaults: { img: 'assets/screenshots/v131-03-categories.png',         glow: 'rgba(6, 182, 212, 0.4)' }
     };
 
     tabBtns.forEach((btn) => {
