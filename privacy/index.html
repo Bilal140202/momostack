@@ -140,7 +140,11 @@
           </ul>
           <p style="color: var(--text-muted); line-height: 1.75; margin-top: 18px;">
             Nothing else is transmitted. No usage events, no identifiers we assign, no session data,
-            no crash reports, no advertising signals.
+            no advertising signals. One exception from version 1.3.2: if the app crashes, a crash report
+            (error type, stack trace, app and Android version, device model) is sent to Sentry, our
+            crash-reporting provider, so we can fix it. Crash reports never contain your links, notes,
+            screenshots or OCR text, and you can turn them off in Settings &gt; Privacy &amp; Safety &gt;
+            Send crash reports.
           </p>
         </div>
       </section>
